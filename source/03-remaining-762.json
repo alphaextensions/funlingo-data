@@ -1,0 +1,6208 @@
+{
+ "note": "Example sentences for the remaining idioms of static/wordmeta/en-phrases.json that appear in Tatoeba (after the first 1,000 and the next 10,000). source: wiktionary = usage example from English Wiktionary (CC BY-SA 4.0); tatoeba = sentence from Tatoeba (CC BY 2.0 FR, tatoebaId = sentence id); written = written for this file; none = left empty (unsuitable for a general audience or not a real phrase). meaningSource = chosen marks a meaning rewritten as the common everyday sense. Not yet reviewed by a person.",
+ "built": "2026-12-25",
+ "entries": [
+  {
+   "idiom": "end run",
+   "meaning": "a clever way to avoid an obstacle by going around it indirectly",
+   "example": "The team made an end run around the rules to get the project approved.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "end of quote",
+   "meaning": "said aloud to show a quotation has finished",
+   "example": "The manager said the project is on schedule, end of quote.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "end of days",
+   "meaning": "the time when the world is said to end",
+   "example": "The old prophet warned that the end of days was near.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "en garde",
+   "meaning": "a fencing warning to get ready to fight, meaning on guard",
+   "example": "The fencer raised her sword and shouted, en garde!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "en bloc",
+   "meaning": "all together as one group",
+   "example": "Those agenda items were taken up en bloc for discussion.",
+   "source": "tatoeba",
+   "tatoebaId": 42001,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "empty the tank",
+   "meaning": "to give everything you have in a final big effort",
+   "example": "She emptied the tank in the final lap and won the race.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "emperor's new clothes",
+   "meaning": "something obviously flawed that everyone is too polite or afraid to mention",
+   "example": "Everyone praised the plan, but it was clearly a case of the emperor's new clothes.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "embrace, extend and extinguish",
+   "meaning": "A strategy of marketing that involves extending widely used standards of product categories with proprietary capabilities, and then using the differences to disadvantage ",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "email apnea",
+   "meaning": "a habit of holding your breath while reading emails",
+   "example": "Email apnea happens while holding your breath when reading emails.",
+   "source": "tatoeba",
+   "tatoebaId": 8579729,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "elephant ear",
+   "meaning": "a sweet, flat fried pastry sold at fairs",
+   "example": "Tom bought an elephant ear.",
+   "source": "tatoeba",
+   "tatoebaId": 12916049,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "elementary, my dear Watson",
+   "meaning": "a joking reply meaning it is obvious, said after solving something",
+   "example": "You found my keys already? Elementary, my dear Watson!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "eighth wonder of the world",
+   "meaning": "something so amazing it deserves to be ranked among the great wonders",
+   "example": "The Banaue Rice Terraces are occasionally called the \"Eighth Wonder of the World\".",
+   "source": "tatoeba",
+   "tatoebaId": 9849328,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "eid mubarak",
+   "meaning": "a greeting wishing someone a happy Eid festival",
+   "example": "She hugged her neighbors and said, Eid Mubarak, at the festival.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "egg tart",
+   "meaning": "a small baked pastry filled with egg custard",
+   "example": "Egg tarts, when freshly baked, are a real delicacy.",
+   "source": "tatoeba",
+   "tatoebaId": 1326633,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "edge of the world",
+   "meaning": "a very remote place, far from everything",
+   "example": "Elias was standing at the edge of the world.",
+   "source": "tatoeba",
+   "tatoebaId": 11615104,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ecologically friendly",
+   "meaning": "not harmful to nature and the environment",
+   "example": "We switched to ecologically friendly cleaning products to protect the river.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "eat someone's dust",
+   "meaning": "To be outrun.",
+   "example": "You better move fast before you eat his dust.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "eat my dust",
+   "meaning": "An in-your-face mockery to a losing rival, especially in a race",
+   "example": "I'm ahead of ya! Eat my dust!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "easy on the eyes",
+   "meaning": "pleasant to look at",
+   "example": "This large type is easy on the eyes.",
+   "source": "tatoeba",
+   "tatoebaId": 57992,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "easy mark",
+   "meaning": "a person who is easily tricked or taken advantage of",
+   "example": "He is an easy mark at cards.",
+   "source": "tatoeba",
+   "tatoebaId": 292204,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "easy come, easy go",
+   "meaning": "Easily won and easily lost (usually said when resigned to a loss; something that comes in the same way, goes in the same way)",
+   "example": "They took $200 with them into the casino, and regarded their winnings as easy come, easy go.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ears are burning",
+   "meaning": "used when you feel that other people are talking about you",
+   "example": "Were you talking about me? My ears were burning all evening!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "early bloomer",
+   "meaning": "a person who succeeds or shows talent early in life",
+   "example": "Mia was an early bloomer and wrote her first novel at sixteen.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dumpster fire",
+   "meaning": "a chaotic, badly managed situation that is a complete disaster",
+   "example": "The meeting was a total dumpster fire; nobody agreed on anything.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dumb bunny",
+   "meaning": "A stupid person.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "duly noted",
+   "meaning": "used to say you have heard and will remember something",
+   "example": "Duly noted; I will send the report before Friday.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "duke it out",
+   "meaning": "To fight, especially with the fists.",
+   "example": "A large crowd came to watch the boxers duke it out.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drunk tank",
+   "meaning": "a cell where drunk people are held until they sober up",
+   "example": "I spent the night in the drunk tank.",
+   "source": "tatoeba",
+   "tatoebaId": 12511942,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drug on the market",
+   "meaning": "something so plentiful that nobody wants to buy it",
+   "example": "After the new model appeared, the old phone became a drug on the market.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drug bust",
+   "meaning": "a police operation that seizes illegal drugs",
+   "example": "The police have made hundreds of drug busts across the country.",
+   "source": "tatoeba",
+   "tatoebaId": 238278,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drive truck",
+   "meaning": "to work as a truck driver",
+   "example": "After leaving school, he went to drive truck across the country.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drive stick",
+   "meaning": "To drive a stickshift vehicle.",
+   "example": "I learned to drive stick at a young age.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dripping wet",
+   "meaning": "extremely wet",
+   "example": "We came home dripping wet after the storm caught us outside.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dredge up",
+   "meaning": "To find by diligently searching, especially from unsavory sources.",
+   "example": "Where did you dredge up the idea that they didn't know what hospital he was born in?",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "draw down",
+   "meaning": "To pull out a firearm and point it at someone.",
+   "example": "We need to draw down 10 million dollars.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "draw and quarter",
+   "meaning": "To severely punish or criticize someone.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "draw a bead on",
+   "meaning": "To aim a gun at.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drastic times call for drastic measures",
+   "meaning": "in a very bad situation, you may need to take extreme action",
+   "example": "Drastic times call for drastic measures.",
+   "source": "tatoeba",
+   "tatoebaId": 1040738,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drama llama",
+   "meaning": "a person who makes everything dramatic",
+   "example": "Mary is a drama llama.",
+   "source": "tatoeba",
+   "tatoebaId": 12237929,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "drag up",
+   "meaning": "to bring up an unpleasant event from the past",
+   "example": "Will you stop dragging up conversations from 30 years ago!",
+   "source": "tatoeba",
+   "tatoebaId": 12133147,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "down the way",
+   "meaning": "Further along a southern direction or downhill route.",
+   "example": "They live just down the way.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "down the line",
+   "meaning": "later in the future, further along in time",
+   "example": "Who knows what might happen a few years down the line?",
+   "source": "tatoeba",
+   "tatoebaId": 5919566,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "down south",
+   "meaning": "In or to the southern part of an area, country, etc.",
+   "example": "They sent him down south, but he came back home the first chance he got.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "down in flames",
+   "meaning": "to fail badly and in a very public way",
+   "example": "His big plan went down in flames when the investors pulled out.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "down and dirty",
+   "meaning": "to get fully involved in tough, hands-on work",
+   "example": "The mechanics got down and dirty to repair the engine before the race.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dot dot dot",
+   "meaning": "a spoken pause meaning an unfinished thought or something left out",
+   "example": "Her message just said dot dot dot, so I wondered what she meant.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "doss down",
+   "meaning": "To sleep on someone's sofa or floor because there is no bed spare.",
+   "example": "After the party, John let me doss down on the living-room floor.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "doss around",
+   "meaning": "to spend time lazily doing nothing useful",
+   "example": "On Saturday they decided to just doss around at the park.",
+   "source": "tatoeba",
+   "tatoebaId": 9004020,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "doss about",
+   "meaning": "to spend time lazily doing nothing useful",
+   "example": "We barely do any work in geography lessons, we just doss about.",
+   "source": "tatoeba",
+   "tatoebaId": 9004014,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dope sick",
+   "meaning": "Ill due to withdrawal from drugs, especially opiates; in withdrawal.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "donkey's ears",
+   "meaning": "A long time, years and years.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "done did",
+   "meaning": "Used to form the cessative past tense.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "done and dusted",
+   "meaning": "completely finished and done properly",
+   "example": "The contract is signed, so the deal is done and dusted.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "donder and blitzen",
+   "meaning": "An expression of exasperation.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't tread on me",
+   "meaning": "A slogan, associated during the American Revolutionary War with freedom from British rule, and in more recent years with libertarianism and anti-government sentiments.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't touch that dial",
+   "meaning": "used on radio or TV to tell people to keep listening",
+   "example": "We'll be right back after this break, so don't touch that dial!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't shoot the messenger",
+   "meaning": "don't blame the person who brings bad news",
+   "example": "I'm just telling you what happened, so don't shoot the messenger.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't shit in your own nest",
+   "meaning": "Synonym of don't shit where you eat.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't quit your day job",
+   "meaning": "a joke telling someone they are not good enough at something to do it as a job",
+   "example": "Don't quit your day job.",
+   "source": "tatoeba",
+   "tatoebaId": 4889718,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't put all your eggs in one basket",
+   "meaning": "don't risk everything on just one plan or thing",
+   "example": "Don't put all your eggs in one basket.",
+   "source": "tatoeba",
+   "tatoebaId": 354740,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't let the bedbugs bite",
+   "meaning": "a bedtime wish for someone to sleep well",
+   "example": "Good night, sleep tight, don't let the bedbugs bite.",
+   "source": "tatoeba",
+   "tatoebaId": 2079757,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't give up your day job",
+   "meaning": "a joke telling someone they are not good enough at something to do it as a job",
+   "example": "Don't give up your day job.",
+   "source": "tatoeba",
+   "tatoebaId": 2288937,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't get mad, get even",
+   "meaning": "don't get angry, take revenge instead",
+   "example": "Don't get mad. Get even.",
+   "source": "tatoeba",
+   "tatoebaId": 10719081,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't drop the soap",
+   "meaning": "Used as a mockery to someone who is about to be or should be confined in prison.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't do anything I wouldn't do",
+   "meaning": "a cheerful goodbye telling someone to enjoy themselves",
+   "example": "Don't do anything I wouldn't do.",
+   "source": "tatoeba",
+   "tatoebaId": 671627,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't count your chickens before they've hatched",
+   "meaning": "don't count on a good result before it has actually happened",
+   "example": "Don’t count your chickens before they’ve hatched.",
+   "source": "tatoeba",
+   "tatoebaId": 11552333,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't change a winning team",
+   "meaning": "if something is working well, do not change it",
+   "example": "Don't change a winning team.",
+   "source": "tatoeba",
+   "tatoebaId": 5265448,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't be that guy",
+   "meaning": "used to warn someone not to behave in an annoying or rude way",
+   "example": "Don't be that guy who talks loudly during the movie.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "don't @ me",
+   "meaning": "used to say you do not want to hear any arguments about your opinion",
+   "example": "Pineapple on pizza is great, and don't @ me about it.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dogs have masters, cats have staff",
+   "meaning": "dogs are loyal to their owners, but cats expect to be served",
+   "example": "Dogs have masters. Cats have staff.",
+   "source": "tatoeba",
+   "tatoebaId": 4658370,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dog's dinner",
+   "meaning": "a very bad mess or failure",
+   "example": "To err is human, but to make a complete dog's dinner of something requires a computer.",
+   "source": "tatoeba",
+   "tatoebaId": 10153263,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dog's breakfast",
+   "meaning": "a very bad mess or disorderly situation",
+   "example": "To err is human, but to make a complete dog's breakfast of something requires a computer.",
+   "source": "tatoeba",
+   "tatoebaId": 10153264,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dog tag",
+   "meaning": "a metal ID tag worn by soldiers",
+   "example": "The soldier wore his dog tag on a chain around his neck.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "does not compute",
+   "meaning": "used to say something makes no sense at all",
+   "example": "A cat that barks? That does not compute.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "doctors make the worst patients",
+   "meaning": "people who are experts at something often struggle to follow their own advice",
+   "example": "Doctors make the worst patients.",
+   "source": "tatoeba",
+   "tatoebaId": 4133461,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "do you have a menu in English",
+   "meaning": "a question asking a restaurant for a menu in English",
+   "example": "Do you have a menu in English?",
+   "source": "tatoeba",
+   "tatoebaId": 3550079,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "do you accept credit cards",
+   "meaning": "a question asking if a shop takes payment by credit card",
+   "example": "Do you accept credit cards?",
+   "source": "tatoeba",
+   "tatoebaId": 399051,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "do to death",
+   "meaning": "Of a trope, joke, topic, idea, etc, to use so often that it becomes trite.",
+   "example": "It's hard to find novel screenplays. All the usual stories have been done to death.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "do the needful",
+   "meaning": "to do what is necessary or needed",
+   "example": "Please do the needful and send the form by tomorrow.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "do one's homework",
+   "meaning": "to prepare by learning about something in advance",
+   "example": "Do your homework on the company before you go to the interview.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "direct action",
+   "meaning": "taking active steps, such as protests or strikes, to get a change",
+   "example": "It's time to take direct action.",
+   "source": "tatoeba",
+   "tatoebaId": 9676807,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dip out",
+   "meaning": "to leave a place early or quietly",
+   "example": "Sami wanted to dip out early.",
+   "source": "tatoeba",
+   "tatoebaId": 7250414,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dine and dash",
+   "meaning": "to eat at a restaurant and run away without paying",
+   "example": "The waiter chased a customer who tried to dine and dash.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "diminishing returns",
+   "meaning": "the point where extra effort gives less and less benefit",
+   "example": "You start getting diminishing returns once you reach a certain threshold.",
+   "source": "tatoeba",
+   "tatoebaId": 6219053,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dig yourself",
+   "meaning": "To obtain a proper understanding of something, to figure something out, to work something out.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dig up dirt",
+   "meaning": "To examine (someone or something) in order to find negative or unfavorable information about them for public opinion, usually with the purpose of embarrassing or discredi",
+   "example": "The freelance investigative reporter made a career of digging up dirt on celebrities for tabloids.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "different strokes for different folks",
+   "meaning": "different people have different tastes and likes",
+   "example": "Different strokes for different folks.",
+   "source": "tatoeba",
+   "tatoebaId": 2480732,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "die a thousand deaths",
+   "meaning": "to suffer terribly from worry or embarrassment",
+   "example": "I died a thousand deaths while waiting for the exam results.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "did not bat",
+   "meaning": "Denotes a player who did not bat in an innings played by their side.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "diamonds are forever",
+   "meaning": "used to say that diamonds last forever, as a symbol of lasting love",
+   "example": "He proposed with a ring, saying diamonds are forever, just like our love.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "devil take the hindmost",
+   "meaning": "everyone should look after themselves, and those left behind must cope",
+   "example": "Everyone rushed for the last tickets, devil take the hindmost.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "devil in disguise",
+   "meaning": "a person who seems good but is really bad or harmful",
+   "example": "Sami was a devil in disguise.",
+   "source": "tatoeba",
+   "tatoebaId": 6696102,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "desperate times call for desperate measures",
+   "meaning": "in a very bad situation, you may need to take extreme action",
+   "example": "Desperate times call for desperate measures.",
+   "source": "tatoeba",
+   "tatoebaId": 2193580,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "delay no more",
+   "meaning": "Fuck you; fuck your mother.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "deep pockets",
+   "meaning": "An ample supply of money, especially money which one is willing to spend.",
+   "example": "We need an investor with deep pockets to help us get our invention to market.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "deep dive",
+   "meaning": "a very detailed and thorough examination of a topic",
+   "example": "The documentary takes a deep dive into how bees communicate.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "deep dish",
+   "meaning": "a thick pizza baked in a deep pan",
+   "example": "Tom ordered a deep-dish pizza.",
+   "source": "tatoeba",
+   "tatoebaId": 6834811,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "death warrant",
+   "meaning": "an official order allowing someone to be executed",
+   "example": "It is a death warrant for me.",
+   "source": "tatoeba",
+   "tatoebaId": 7782880,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "death rattle",
+   "meaning": "the rattling sound a dying person makes while breathing",
+   "example": "A death rattle marked the end of his suffering.",
+   "source": "tatoeba",
+   "tatoebaId": 13147041,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "death list",
+   "meaning": "A list of people whose death is sought, usually by either a repressive government or a criminal organization.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "death grip",
+   "meaning": "An extremely tight grip.",
+   "example": "The walker held with a death grip to his stick lest he drop it down the hill.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "death by a thousand cuts",
+   "meaning": "a slow failure caused by many small problems",
+   "example": "Death by a thousand cuts is a very real thing.",
+   "source": "tatoeba",
+   "tatoebaId": 13561115,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dear diary",
+   "meaning": "the usual opening words of a diary entry",
+   "example": "She opened her notebook and wrote, Dear diary, today was amazing.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dear Lord",
+   "meaning": "an exclamation of surprise, worry or frustration",
+   "example": "Dear Lord, how did we end up so late?",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "deal a good hand",
+   "meaning": "to give someone good luck or favorable circumstances in life",
+   "example": "I was dealt a good hand.",
+   "source": "tatoeba",
+   "tatoebaId": 66709,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "deal a bad hand",
+   "meaning": "to give someone bad luck or unfavorable circumstances in life",
+   "example": "I got dealt a bad hand.",
+   "source": "tatoeba",
+   "tatoebaId": 2162932,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dead to rights",
+   "meaning": "With sufficient evidence to establish responsibility definitively.",
+   "example": "Because of the video replay, the ref had him dead to rights on the penalty.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dead men's shoes",
+   "meaning": "a job or property you can only get when its owner leaves or dies",
+   "example": "He that waits for dead men's shoes may go long enough barefoot.",
+   "source": "tatoeba",
+   "tatoebaId": 13681192,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dead men tell no tales",
+   "meaning": "a dead person cannot reveal secrets",
+   "example": "Dead men tell no tales.",
+   "source": "tatoeba",
+   "tatoebaId": 246356,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dead heat",
+   "meaning": "A close race or contest in which no winner is apparent.",
+   "example": "Polls indicated a dead heat for the office of dog catcher.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dead duck",
+   "meaning": "One who is in serious danger or trouble.",
+   "example": "She's a dead duck if she starts flirting with my boyfriend!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "daylight robbery",
+   "meaning": "charging a shamefully high price, like open theft",
+   "example": "Those doughnuts cost a crown each? That's daylight robbery!",
+   "source": "tatoeba",
+   "tatoebaId": 10987901,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dart about",
+   "meaning": "to move quickly and suddenly in different directions",
+   "example": "Tiny fish dart about in the shallow water near the rocks.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dark side of the Force",
+   "meaning": "The side of evil; the side that works for evil; the side of the villains.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "danger past, God forgotten",
+   "meaning": "people only pray to God when they are in danger; faith in God is forgotten when danger is alleviated",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "danger past and God forgotten",
+   "meaning": "Alternative form of danger past, God forgotten",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "dance with the devil",
+   "meaning": "to take risks by getting involved with dangerous or bad people",
+   "example": "Lending money to that dangerous gang is like dancing with the devil.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "damn the torpedoes",
+   "meaning": "used to ignore risks and go ahead with a bold plan",
+   "example": "Facing the deadline, the boss said damn the torpedoes and launched the product.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "daily drive",
+   "meaning": "To use (a car or other device) as one's daily driver.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "daft as a brush",
+   "meaning": "silly or foolish",
+   "example": "Tom is as daft as a brush.",
+   "source": "tatoeba",
+   "tatoebaId": 12638653,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut to the quick",
+   "meaning": "to hurt someone deeply, especially emotionally",
+   "example": "I was cut to the quick by her remark.",
+   "source": "tatoeba",
+   "tatoebaId": 250619,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut red tape",
+   "meaning": "To reduce bureaucracy.",
+   "example": "This insurance company is an expert at cutting red tape to process your claim faster.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut one's coat according to one's cloth",
+   "meaning": "to spend only what you can afford",
+   "example": "With less income now, we must cut our coat according to our cloth.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut it up",
+   "meaning": "to enjoy yourself at a party, especially by dancing",
+   "example": "The band started playing, and everyone got up to cut it up on the dance floor.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut it close",
+   "meaning": "To barely complete something.",
+   "example": "Driving 300 miles on one tank of gas was cutting it close, but we arrived safely.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut and come again",
+   "meaning": "A situation where one possesses plenty of wealth or resources.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut about",
+   "meaning": "To go around (move from person to person).",
+   "example": "Calum’s always cutting about spouting shite about his pals.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut a wide swath",
+   "meaning": "to clear a broad path through an area",
+   "example": "The storm cut a wide swath through the forest, knocking down trees.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cut a figure",
+   "meaning": "To present an image; to make an impression.",
+   "example": "To cut a fine/sorry figure.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cuss out",
+   "meaning": "to scold someone angrily using bad language",
+   "example": "The player was issued a warning for cussing out a ball boy.",
+   "source": "tatoeba",
+   "tatoebaId": 9804858,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "curtain twitcher",
+   "meaning": "a nosy person who spies on neighbors from behind curtains",
+   "example": "Tom's neighbour is a bit of a curtain twitcher.",
+   "source": "tatoeba",
+   "tatoebaId": 8811952,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "curiouser and curiouser",
+   "meaning": "used when a situation becomes more and more strange",
+   "example": "“Curiouser and curiouser!” cried Alice.",
+   "source": "tatoeba",
+   "tatoebaId": 10669695,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cum grano salis",
+   "meaning": "With a grain of salt; with a bit of common sense and skepticism.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cuckoo's nest",
+   "meaning": "A lunatic asylum.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cry like a little girl",
+   "meaning": "Of an adult or older child, to bawl unabashedly and pitifully.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cry down",
+   "meaning": "to speak against something and say it is worthless",
+   "example": "They are crying down Tom's new theory.",
+   "source": "tatoeba",
+   "tatoebaId": 305338,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "crumble up",
+   "meaning": "to break something into small crumbs",
+   "example": "Tom crumbled up biscuits and mixed them into the quark.",
+   "source": "tatoeba",
+   "tatoebaId": 9518119,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "crow to pluck",
+   "meaning": "a complaint or issue to settle with someone",
+   "example": "I have a crow to pluck with you.",
+   "source": "tatoeba",
+   "tatoebaId": 5154629,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cross the Rubicon",
+   "meaning": "to make a big decision that cannot be undone",
+   "example": "Quitting my job was crossing the Rubicon; there was no going back.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cross someone's palm",
+   "meaning": "to pay someone, especially a fortune teller, with money",
+   "example": "I crossed Tom's palm with silver.",
+   "source": "tatoeba",
+   "tatoebaId": 6830003,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cross of gold",
+   "meaning": "A public policy which puts the interests of the rich ahead of those of the poor.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "creep on",
+   "meaning": "To monitor in a covert and creepy manner; to stalk.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "creature comfort",
+   "meaning": "Any small item or detail that makes a person feel comfortable and at home.",
+   "example": "My stereo is a creature comfort. As long as I have it I can relax and be happy.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cream off",
+   "meaning": "to take away the best part of something",
+   "example": "The big firm tried to cream off the best students for itself.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "crazy talk",
+   "meaning": "Speech or ideas that are viewed as irrational, absurd, wild, nonsensical or unrealistic.",
+   "example": "She seriously wants to swim across the English Channel? Man, that's crazy talk.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "crash cart",
+   "meaning": "a wheeled cart of emergency medical equipment in hospitals",
+   "example": "The nurse rushed in with the crash cart when the patient collapsed.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "crack kills",
+   "meaning": "Used to warn others of the dangers of crack cocaine and drugs in general.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "crack a book",
+   "meaning": "To open up one's books, especially in order to study.",
+   "example": "You had better crack the books if you want to have any chance of graduating this year.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cover one's bases",
+   "meaning": "To be thorough; to prepare thoroughly or completely.",
+   "example": "She eats a balanced diet, but takes vitamin pills anyway, to cover her bases.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "court of public opinion",
+   "meaning": "public opinion seen as judging a person's actions",
+   "example": "Even if he wins in court, he may lose in the court of public opinion.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "courses for horses",
+   "meaning": "different people suit different things",
+   "example": "Quiet jobs suit some people and busy jobs suit others, courses for horses.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "couple three",
+   "meaning": "two or three, a few",
+   "example": "I'll be back in a couple three days.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "count to five",
+   "meaning": "to count slowly to five, for example to stay calm",
+   "example": "Take a deep breath and count to five before you answer.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "could I see the menu, please",
+   "meaning": "a polite way to ask a restaurant for the menu",
+   "example": "Could I see the menu, please?",
+   "source": "tatoeba",
+   "tatoebaId": 7496141,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cotton to",
+   "meaning": "to start to like someone or something",
+   "example": "She cottoned to him soon.",
+   "source": "tatoeba",
+   "tatoebaId": 310984,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cost cutting",
+   "meaning": "reducing the money a company spends",
+   "example": "The company's cost-cutting measures included laying off 250 employees.",
+   "source": "tatoeba",
+   "tatoebaId": 8969127,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "correctional center",
+   "meaning": "a prison where offenders are held and rehabilitated",
+   "example": "Kalman escaped from the correctional center.",
+   "source": "tatoeba",
+   "tatoebaId": 12077679,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "corner the market",
+   "meaning": "to take control of the whole supply of a product",
+   "example": "Tom's company cornered the market.",
+   "source": "tatoeba",
+   "tatoebaId": 7706157,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cor blimey",
+   "meaning": "an exclamation of surprise",
+   "example": "Cor blimey, that's the biggest cake I've ever seen!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "coon's age",
+   "meaning": "A very long time.",
+   "example": "Jarn hasn't seen Schnie in a coon's age.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cool story bro",
+   "meaning": "a sarcastic reply to a boring or unbelievable story",
+   "example": "Cool story bro, but I still don't believe you.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cook someone's goose",
+   "meaning": "to ruin someone's plans or chances of success",
+   "example": "We must cook his goose before he can do any more harm.",
+   "source": "tatoeba",
+   "tatoebaId": 2222101,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "contrary to all expectations",
+   "meaning": "the opposite of what everyone expected",
+   "example": "Contrary to all expectations, I scored well on the test.",
+   "source": "tatoeba",
+   "tatoebaId": 11752285,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "confound it",
+   "meaning": "damnit or goddamnit (used when expressing anger, frustration or surprise)",
+   "example": "Confound it! I can't find my confounded keys!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "confession booth",
+   "meaning": "a small enclosed booth in a church where people confess to a priest",
+   "example": "The priest waited inside the confession booth at the back of the church.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "comrade in arms",
+   "meaning": "a fellow soldier or fighter",
+   "example": "He was my comrade in arms.",
+   "source": "tatoeba",
+   "tatoebaId": 4295603,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "computer code",
+   "meaning": "the instructions written by programmers to make software work",
+   "example": "She spent the night writing computer code for her new game.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "comparison is the thief of joy",
+   "meaning": "comparing yourself with others makes you unhappy",
+   "example": "Comparison is the thief of joy.",
+   "source": "tatoeba",
+   "tatoebaId": 7673739,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "company town",
+   "meaning": "a town controlled by one big company",
+   "example": "This is a company town.",
+   "source": "tatoeba",
+   "tatoebaId": 3183595,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "comp sci",
+   "meaning": "short for computer science",
+   "example": "We learned about arrays in Comp Sci today.",
+   "source": "tatoeba",
+   "tatoebaId": 10272672,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "common run",
+   "meaning": "ordinary people or things",
+   "example": "He differs from the common run of student.",
+   "source": "tatoeba",
+   "tatoebaId": 300290,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "coming into the world",
+   "meaning": "the act of being born",
+   "example": "Everyone cheered when the baby was coming into the world at last.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "comfort station",
+   "meaning": "a public toilet",
+   "example": "The comfort station offered a much-needed respite from the scorching sun.",
+   "source": "tatoeba",
+   "tatoebaId": 12766308,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come up roses",
+   "meaning": "to turn out well and successfully",
+   "example": "Don't worry, everything will come up roses in the end.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come to papa",
+   "meaning": "Used to encourage someone or something to approach, or an event to occur.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come to order",
+   "meaning": "to begin an official meeting in an orderly way",
+   "example": "Will the meeting please come to order?",
+   "source": "tatoeba",
+   "tatoebaId": 55323,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come to find out",
+   "meaning": "used to say you found out something later, turns out",
+   "example": "I thought the store was closed, but come to find out it was open.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come to a sticky end",
+   "meaning": "to die or fail in an unpleasant way because of your actions",
+   "example": "In a horror film, many characters come to a sticky end.",
+   "source": "tatoeba",
+   "tatoebaId": 12403193,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come to Jesus",
+   "meaning": "To experience or display a conversion or recommitment to Christianity or to undergo a related ritual, especially a public confession of one's sins or weaknesses.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come thick and fast",
+   "meaning": "to arrive quickly and in large numbers",
+   "example": "The bad news came thick and fast.",
+   "source": "tatoeba",
+   "tatoebaId": 11118109,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come online",
+   "meaning": "To enter service or become active.",
+   "example": "It will be some time before the new factory comes online, and until then we can't fulfill demand.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come from a good place",
+   "meaning": "to be motivated by good, kind intentions",
+   "example": "It comes from a good place.",
+   "source": "tatoeba",
+   "tatoebaId": 12722100,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "come at a cost",
+   "meaning": "to have a price or downside that must be paid",
+   "example": "Good things in life often come at a cost.",
+   "source": "tatoeba",
+   "tatoebaId": 3241265,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "color me",
+   "meaning": "I am (adjective).",
+   "example": "Well, color me surprised! I wasn't expecting you here.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cold storage",
+   "meaning": "storage in a refrigerated place to keep food fresh",
+   "example": "The fish are kept in cold storage until the trucks arrive.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cold meat",
+   "meaning": "sliced cooked meat served cold",
+   "example": "For lunch we had bread, cheese, and some cold meat.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cold hard cash",
+   "meaning": "money in the form of real coins and banknotes",
+   "example": "The gift cards are just as good as cold, hard cash.",
+   "source": "tatoeba",
+   "tatoebaId": 8310286,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cold hands, warm heart",
+   "meaning": "having cold hands is said to show a kind heart",
+   "example": "Your hands are freezing! Well, cold hands, warm heart, they say.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cold day in Hell",
+   "meaning": "The time of occurrence of an event that will never happen.",
+   "example": "It'll be a cold day in hell when that happens.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "code red",
+   "meaning": "a state of serious and immediate urgency",
+   "example": "U.N. Secretary-General Antonio Guterres described the findings as \"code red for humanity.”",
+   "source": "tatoeba",
+   "tatoebaId": 10230422,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cock on",
+   "meaning": "Performed well; excellent; exact; correct.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cock of the walk",
+   "meaning": "a proud, bossy person who thinks he is the most important",
+   "example": "He was the cock of the walk.",
+   "source": "tatoeba",
+   "tatoebaId": 71988,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clued up",
+   "meaning": "well informed about a subject or situation",
+   "example": "She knows everything. She's really clued up.",
+   "source": "tatoeba",
+   "tatoebaId": 9929233,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clued in",
+   "meaning": "well informed about a subject or situation",
+   "example": "Tom hasn't been clued in yet.",
+   "source": "tatoeba",
+   "tatoebaId": 9942975,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clout chaser",
+   "meaning": "a person who seeks fame or influence by associating with famous people",
+   "example": "Clout chasers will be blocked on sight.",
+   "source": "tatoeba",
+   "tatoebaId": 11925879,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cloud seven",
+   "meaning": "a state of great happiness",
+   "example": "She was on cloud seven after getting the job offer.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clothes don't make the man",
+   "meaning": "you cannot judge a person by their clothes",
+   "example": "Clothes don't make the man.",
+   "source": "tatoeba",
+   "tatoebaId": 10678190,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "close to the vest",
+   "meaning": "keeping your plans secret and not revealing them",
+   "example": "Any good negotiator plays his cards close to the vest.",
+   "source": "tatoeba",
+   "tatoebaId": 2059130,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "close the books",
+   "meaning": "to finish and finalize a company's financial records for a period",
+   "example": "The accountants closed the books for the year on December thirty-first.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "close only counts in horseshoes",
+   "meaning": "nearly succeeding is not good enough",
+   "example": "You missed the goal by an inch, but close only counts in horseshoes.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "close but no cigar",
+   "meaning": "used when someone nearly succeeded but did not quite win",
+   "example": "Your answer was nearly right, but close but no cigar.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clock up",
+   "meaning": "To accumulate (an amount of time or experience).",
+   "example": "To become a pilot, you must clock up at least 1,000 hours flying time.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cling on",
+   "meaning": "to hold on tightly to something",
+   "example": "He clung on to the rope until help arrived.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cleanup on aisle",
+   "meaning": "a store announcement that a spill needs cleaning up",
+   "example": "Attention shoppers, cleanup on aisle five, please.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clean sweep",
+   "meaning": "a complete victory in which one side wins everything",
+   "example": "The home team made a clean sweep, winning all five games.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clean money",
+   "meaning": "money earned honestly and legally",
+   "example": "He insists his savings are clean money, earned from honest work.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "clap eyes on",
+   "meaning": "to see someone or something for the first time",
+   "example": "I have never clapped eyes on you before.",
+   "source": "tatoeba",
+   "tatoebaId": 71120,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "city mouse",
+   "meaning": "a person who prefers city life",
+   "example": "I am a city mouse.",
+   "source": "tatoeba",
+   "tatoebaId": 2079858,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "citation needed",
+   "meaning": "a joking reply asking for proof of a claim",
+   "example": "Everyone says he's the best singer ever, but citation needed.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "circular argument",
+   "meaning": "an argument that wrongly assumes what it is trying to prove",
+   "example": "Only in philosophy can you use a circular argument and get praised for it.",
+   "source": "tatoeba",
+   "tatoebaId": 411024,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "circle the wagons",
+   "meaning": "to get ready to defend yourself against criticism or attack",
+   "example": "They circled the wagons for protection.",
+   "source": "tatoeba",
+   "tatoebaId": 12775707,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "circle the drain",
+   "meaning": "to be failing and heading toward total collapse",
+   "example": "The failing shop was circling the drain, with almost no customers left.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chuffing heck",
+   "meaning": "a mild exclamation of surprise or annoyance",
+   "example": "What the chuffing heck is an 'off-ramp'?",
+   "source": "tatoeba",
+   "tatoebaId": 13337173,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chuck out",
+   "meaning": "to throw something away",
+   "example": "Chuck out all these papers!",
+   "source": "tatoeba",
+   "tatoebaId": 11684939,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chuck off",
+   "meaning": "to force someone to leave a vehicle",
+   "example": "You noisy children will be chucked off by the driver.",
+   "source": "tatoeba",
+   "tatoebaId": 64323,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chuck it down",
+   "meaning": "To rain heavily.",
+   "example": "It's really chucking it down! I'm glad I brought my umbrella.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chub up",
+   "meaning": "To become chubby; to grow fat.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chow down",
+   "meaning": "To eat, especially to eat vigorously.",
+   "example": "We're all famished; it's time to chow down.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chop it up",
+   "meaning": "to cut something into small pieces",
+   "example": "Take the meat and chop it up a bit!",
+   "source": "tatoeba",
+   "tatoebaId": 12622402,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "choke out",
+   "meaning": "to say something with great difficulty, as if choking",
+   "example": "She managed to choke out a few words through her tears.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "choc chip",
+   "meaning": "short for chocolate chip",
+   "example": "Choc chip ice cream is my favourite.",
+   "source": "tatoeba",
+   "tatoebaId": 2812714,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chip up",
+   "meaning": "To cause something to have chips, cracks or dents.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chink in the armor",
+   "meaning": "a weak point in something that seemed strong",
+   "example": "There must be a chink in the armour somewhere.",
+   "source": "tatoeba",
+   "tatoebaId": 10362997,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "china plate",
+   "meaning": "a plate made of fine porcelain",
+   "example": "She served dessert on a delicate china plate.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "children should be seen and not heard",
+   "meaning": "children should behave well and stay quiet around adults",
+   "example": "Children should be seen and not heard.",
+   "source": "tatoeba",
+   "tatoebaId": 245783,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chicken strips",
+   "meaning": "strips of breaded fried chicken",
+   "example": "Tom's mum brought him a plateful of chicken strips.",
+   "source": "tatoeba",
+   "tatoebaId": 12999848,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chicken run",
+   "meaning": "a fenced outdoor area where chickens can run around",
+   "example": "The farmer built a fence around the chicken run to keep foxes out.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chicken noodle soup",
+   "meaning": "a soup made with chicken and noodles",
+   "example": "Even though he didn't like chicken noodle soup, he ate the whole bowl.",
+   "source": "tatoeba",
+   "tatoebaId": 10205999,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chicken from hell",
+   "meaning": "An extinct theropod dinosaur of species Anzu wyliei.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chew the cud",
+   "meaning": "to chew food again, as cows do",
+   "example": "The ewe was chewing the cud.",
+   "source": "tatoeba",
+   "tatoebaId": 11169303,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chew off",
+   "meaning": "to remove something by biting and chewing it",
+   "example": "The puppy chewed off the corner of my book.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cherry on the cake",
+   "meaning": "a final nice extra that makes something even better",
+   "example": "Winning the prize was the cherry on the cake of a great year.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chef's kiss",
+   "meaning": "a gesture or exclamation meaning something is perfect",
+   "example": "That pasta was perfect, chef's kiss!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cheese off",
+   "meaning": "to annoy someone",
+   "example": "It really cheeses me off when people talk during the film.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cheers my dears",
+   "meaning": "a cheerful toast said when drinking together",
+   "example": "Everyone raised a glass and said, cheers my dears!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cheeky chops",
+   "meaning": "a cheeky, impudent person",
+   "example": "Mary is such a little cheeky chops!",
+   "source": "tatoeba",
+   "tatoebaId": 8450554,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "check yourself before you wreck yourself",
+   "meaning": "think about your actions before you get into trouble",
+   "example": "You better check yourself before you wreck yourself.",
+   "source": "tatoeba",
+   "tatoebaId": 13296876,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "check you out",
+   "meaning": "a way of admiring someone, like look at you",
+   "example": "Check you out in that new suit; you look fantastic!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cheaters never prosper",
+   "meaning": "people who cheat will not succeed in the end",
+   "example": "Cheaters never prosper, as the student learned when he failed the exam.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cheat code",
+   "meaning": "a secret code that gives special advantages in a video game",
+   "example": "If you enable debug mode in the game, you can even use cheat codes in it.",
+   "source": "tatoeba",
+   "tatoebaId": 8681173,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chase off",
+   "meaning": "To drive someone or something away.",
+   "example": "The bears were interested in the campers' food, but they chased them off.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "charm offensive",
+   "meaning": "a campaign of using charm to win people's support",
+   "example": "Layla went on a charm offensive to talk to Sami.",
+   "source": "tatoeba",
+   "tatoebaId": 6302466,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "charge down",
+   "meaning": "to rush forcefully down or toward something",
+   "example": "Tom charged down the stairs.",
+   "source": "tatoeba",
+   "tatoebaId": 3727499,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "channel hop",
+   "meaning": "To quickly scan the channels on a television using a remote control.",
+   "example": "I channel hopped for half an hour before deciding nothing worth watching was on television.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "change horses in midstream",
+   "meaning": "to change plans in the middle of a task",
+   "example": "Don't change horses in midstream.",
+   "source": "tatoeba",
+   "tatoebaId": 1422381,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chance'd be a fine thing",
+   "meaning": "Synonym of no chance or fat chance, with a somewhat more cheerful attitude.",
+   "example": "Me winning the lotto? Chance'd be a fine thing.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "chalk off",
+   "meaning": "To record a score or event, as if on a chalkboard.",
+   "example": "We had chalked him off as an idiot!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "center field",
+   "meaning": "A central role in some activity that requires speed.",
+   "example": "I'd be happy to play center field on this proposal. I can cover a lot of ground.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "caught on the hop",
+   "meaning": "unprepared when something unexpected happens",
+   "example": "I don't like being caught on the hop.",
+   "source": "tatoeba",
+   "tatoebaId": 12070096,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "catcher's mitt",
+   "meaning": "a large padded glove worn by a baseball catcher",
+   "example": "The ball landed right in the catcher's mitt.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "catch napping",
+   "meaning": "to surprise someone who is not paying attention",
+   "example": "Tom was caught napping on the job.",
+   "source": "tatoeba",
+   "tatoebaId": 10502206,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "catch feelings",
+   "meaning": "to start to fall in love",
+   "example": "I'm afraid I caught feelings way too early and way too quickly towards you.",
+   "source": "tatoeba",
+   "tatoebaId": 12760061,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "catch as catch can",
+   "meaning": "using whatever means are available, without planning",
+   "example": "Dinner was catch as catch can; everyone grabbed whatever food they could find.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "catch air",
+   "meaning": "to jump high off the ground, as in skateboarding",
+   "example": "The skateboarder caught air off the ramp and flipped.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "catch a wave",
+   "meaning": "to ride a wave on a surfboard",
+   "example": "The surfers waited patiently to catch a wave.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cat's whiskers",
+   "meaning": "something or someone that is excellent",
+   "example": "He thought his new car was the cat's whiskers.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cat scratch disease",
+   "meaning": "a mild illness caused by a cat scratch",
+   "example": "Declawing is not recommended to prevent cat scratch disease.",
+   "source": "tatoeba",
+   "tatoebaId": 11915173,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cat meat",
+   "meaning": "Someone who has been badly beaten.",
+   "example": "Anyone who attacks this fort will be turned to cat meat.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cast-iron stomach",
+   "meaning": "a very strong stomach that can digest almost anything",
+   "example": "Tom has a cast iron stomach. He can eat just about anything.",
+   "source": "tatoeba",
+   "tatoebaId": 1040614,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cast the first stone",
+   "meaning": "to be the first to accuse or blame someone else",
+   "example": "Let him who is without sin cast the first stone.",
+   "source": "tatoeba",
+   "tatoebaId": 432665,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cast over",
+   "meaning": "To ponder; to consider or think about.",
+   "example": "The projections cast doubt over the future of the business.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cast anchor",
+   "meaning": "to drop anchor and stop a ship",
+   "example": "The ship cast anchor at Kobe.",
+   "source": "tatoeba",
+   "tatoebaId": 273456,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cash up",
+   "meaning": "to count the money in the till at the end of the day",
+   "example": "After closing, the cashier stayed to cash up the till.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cash money",
+   "meaning": "real money in coins and banknotes",
+   "example": "He paid in cash money, handing over crisp banknotes.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "case up",
+   "meaning": "Synonym of catch a case (to commit a crime and be arrested for it)",
+   "example": "I can't believe you got cased up for what happened at the store.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "carved in stone",
+   "meaning": "Unchangeable.",
+   "example": "Until you sign it, the terms of the contract aren't yet carved in stone.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cart off",
+   "meaning": "to take something away in a cart or truck",
+   "example": "The workers carted off the broken furniture in a truck.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "carry coals to Newcastle",
+   "meaning": "to do something pointless because it is already plentiful",
+   "example": "That's like carrying coals to Newcastle.",
+   "source": "tatoeba",
+   "tatoebaId": 42333,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "care killed the cat",
+   "meaning": "worrying too much is harmful",
+   "example": "Stop worrying so much; care killed the cat, you know.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "care a whit",
+   "meaning": "to care even a little bit",
+   "example": "I don't care a whit.",
+   "source": "tatoeba",
+   "tatoebaId": 12351508,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "care a fig",
+   "meaning": "to care even a little bit",
+   "example": "I don't care a fig about it!",
+   "source": "tatoeba",
+   "tatoebaId": 427692,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cardboard cut-out",
+   "meaning": "a life-size flat figure of a person made of card",
+   "example": "Fans took photos with a cardboard cut-out of the singer.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cap it all off",
+   "meaning": "to add the final bad or good thing to a series of events",
+   "example": "We missed the bus, got soaked, and to cap it all off, lost our tickets.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "can of corn",
+   "meaning": "An easily caught fly ball.",
+   "example": "He hits a can of corn to left.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "can man",
+   "meaning": "A firefighter whose task is to haul a fire extinguisher.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "camp down",
+   "meaning": "To lie down or rest somewhere.",
+   "example": "He camped down at my feet.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "call to arms",
+   "meaning": "a strong appeal to people to take action",
+   "example": "The leader's speech was a call to arms for all volunteers.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "call to account",
+   "meaning": "to make someone explain or take responsibility for something",
+   "example": "Tom will be called to account for that.",
+   "source": "tatoeba",
+   "tatoebaId": 13251304,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "call on the carpet",
+   "meaning": "to scold someone severely, usually for a mistake",
+   "example": "He was caught cheating on the exam and got called on the carpet.",
+   "source": "tatoeba",
+   "tatoebaId": 289610,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "call it even",
+   "meaning": "To declare debts resolved or favors or other exchange equitable.",
+   "example": "Since you paid for dinner last time, I'll pay this time, and we'll call it even.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cake topper",
+   "meaning": "A tattoo on the lower back, especially one centered immediately above the buttocks; a tramp stamp.",
+   "example": "Our wedding cake had a cake topper of a miniature bride and groom.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cake crumbs",
+   "meaning": "Hardly anything.",
+   "example": "All that was left of his business were a few measly cake crumbs.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cake and wine",
+   "meaning": "A restricted diet of bread and water, imposed as a disciplinary measure.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "cable guy",
+   "meaning": "a man who installs cable television or internet",
+   "example": "The cable guy arrived at noon to fix our internet.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by the moment",
+   "meaning": "changing quickly as time passes",
+   "example": "The weather here changes by the moment.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by the job",
+   "meaning": "paid a set amount for each job, not by the hour",
+   "example": "We're paid by the job.",
+   "source": "tatoeba",
+   "tatoebaId": 248866,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by the Grace of God",
+   "meaning": "thanks to divine help or great luck",
+   "example": "He survived the crash by the Grace of God.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by return mail",
+   "meaning": "by the next mail going back to the sender",
+   "example": "We look forward to receiving your quote by return mail.",
+   "source": "tatoeba",
+   "tatoebaId": 272503,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by rail",
+   "meaning": "Via a train.",
+   "example": "Cotton was increasingly shipped by rail.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by no stretch",
+   "meaning": "not even close, definitely not",
+   "example": "By no stretch of the imagination was it an easy exam.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by little and little",
+   "meaning": "a little at a time",
+   "example": "The pond dried up by little and little through the summer.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by left",
+   "meaning": "Done without abiding by proper rules and procedures, as it may be more convenient to ignore them entirely, bend the rules or use a workaround.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by inches",
+   "meaning": "very slowly, in tiny steps",
+   "example": "The glacier moves but by inches.",
+   "source": "tatoeba",
+   "tatoebaId": 44323,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by golly",
+   "meaning": "an exclamation of surprise",
+   "example": "By golly, look at the time, I must be on my way.",
+   "source": "tatoeba",
+   "tatoebaId": 13603018,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by eye",
+   "meaning": "by looking and guessing, without measuring",
+   "example": "He measured the board by eye and cut it perfectly.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by extension",
+   "meaning": "Used to connect the internal logic of two statements.",
+   "example": "He argued that the failure of a democratic government, by extension, meant the failure of the people.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by committee",
+   "meaning": "With any of the results cynically attributed to committee projects, e.g. unnecessary complexity, inconsistency, logical flaws, lack of a unifying vision, banality, lack o",
+   "example": "A camel is a horse designed by committee.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by any measure",
+   "meaning": "no matter how you judge or measure it",
+   "example": "By any measure, the festival was a huge success.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "by a wide margin",
+   "meaning": "by a large difference",
+   "example": "She won the election by a wide margin.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "buyer beware",
+   "meaning": "a warning that the buyer is responsible for checking quality",
+   "example": "Used cars can hide problems, so buyer beware.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "buy the farm",
+   "meaning": "To die; generally, to die in battle or in a plane crash.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "buy low, sell high",
+   "meaning": "the basic advice to purchase cheaply and sell for a profit",
+   "example": "The golden rule of investing is simple: buy low, sell high.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "button it",
+   "meaning": "To be quiet, stop talking.",
+   "example": "I don't need any advice from you, so button it.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "butter my butt and call me a biscuit",
+   "meaning": "an exclamation of great surprise",
+   "example": "Well, butter my butt and call me a biscuit!",
+   "source": "tatoeba",
+   "tatoebaId": 13997765,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "butt chin",
+   "meaning": "A cleft chin.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "butt cheek",
+   "meaning": "A buttock.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "but for the grace of God",
+   "meaning": "used to say you could easily have suffered the same bad luck",
+   "example": "There but for the grace of God go I.",
+   "source": "tatoeba",
+   "tatoebaId": 11233395,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "busy bee",
+   "meaning": "a hardworking person who is always busy",
+   "example": "Mom is a busy bee, always cleaning, cooking, and fixing something.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bust up",
+   "meaning": "to break up or ruin something",
+   "example": "He tried to bust up their friendship out of jealousy.",
+   "source": "tatoeba",
+   "tatoebaId": 12655267,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bust on",
+   "meaning": "to tease or make fun of someone",
+   "example": "His friends always bust on him about his silly hat.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bust down",
+   "meaning": "Break down;",
+   "example": "I'll bust him down until he cries.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bury the lede",
+   "meaning": "to hide the most important news deep inside a story",
+   "example": "The article buried the lede by hiding the main news in paragraph ten.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "burst a blood vessel",
+   "meaning": "to become extremely angry",
+   "example": "Dad nearly burst a blood vessel when he saw the dent in the car.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "burning question",
+   "meaning": "an urgent and important question needing an answer",
+   "example": "For Fadil, the burning question was why.",
+   "source": "tatoeba",
+   "tatoebaId": 5876296,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "burner account",
+   "meaning": "a fake anonymous account used for temporary purposes",
+   "example": "I forgot to post this under my burner account.",
+   "source": "tatoeba",
+   "tatoebaId": 10032057,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "burn that bridge when one comes to it",
+   "meaning": "To anticipate dealing with a problem or situation either by acting in a manner that alienates or cuts ties with others, or merely with the expectation of encountering tro",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "burn phone",
+   "meaning": "A cell phone purchased anonymously with cash, used for only a short time and then discarded so that the owner is untraceable.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "burn bread",
+   "meaning": "To cause something unfortunate to happen to (someone) by mentioning it; to jinx something for (someone).",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "buoy up",
+   "meaning": "to lift someone's spirits and make them feel hopeful",
+   "example": "The good news buoyed up the whole team after a hard week.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bunny suit",
+   "meaning": "a costume that makes you look like a rabbit",
+   "example": "The guy in the Easter bunny suit was interacting with the kids.",
+   "source": "tatoeba",
+   "tatoebaId": 11678081,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bunk in",
+   "meaning": "to sleep somewhere for a short time",
+   "example": "Tom bunked in the pool house.",
+   "source": "tatoeba",
+   "tatoebaId": 12187869,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bundle off",
+   "meaning": "to send someone away quickly and without ceremony",
+   "example": "They bundled the kids off to school before the storm arrived.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bundle of energy",
+   "meaning": "a very lively person who is always active",
+   "example": "That kid is a little bundle of energy.",
+   "source": "tatoeba",
+   "tatoebaId": 47551,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bumper crop",
+   "meaning": "An excess of something; a large yield.",
+   "example": "The kindergarten seems to have a bumper crop of new children this year.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bump up",
+   "meaning": "To increase something suddenly.",
+   "example": "It bumps up on the wall here.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bum's rush",
+   "meaning": "a forced and sudden removal from a place",
+   "example": "The rude guest got the bum's rush from the security guards.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bull session",
+   "meaning": "an informal group talk about everyday topics",
+   "example": "We had a late-night bull session about movies and music.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "built like a tank",
+   "meaning": "Broad-shouldered and of solid, muscular build.",
+   "example": "Standing 6'8\" and built like a tank, Adam was not a man to be messed with.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "built different",
+   "meaning": "unusually talented or tougher than other people",
+   "example": "She trains harder than anyone, and everyone agrees she is built different.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "build a better mousetrap",
+   "meaning": "To create a new product, method, or idea that is better than an existing version of something already common or widely used.",
+   "example": "Of all the inventors to obtain patents, only a few have really built a better mousetrap.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "buffer zone",
+   "meaning": "an area kept between two sides to keep them apart",
+   "example": "Soldiers patrolled the buffer zone between the two countries.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "budget crisis",
+   "meaning": "a serious shortage of money to run things",
+   "example": "We're facing a budget crisis.",
+   "source": "tatoeba",
+   "tatoebaId": 4665389,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bucket brigade",
+   "meaning": "a line of people passing things hand to hand",
+   "example": "Children joined the bucket brigade, eager to help their parents fight the flames.",
+   "source": "tatoeba",
+   "tatoebaId": 12917982,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "buck the trend",
+   "meaning": "to do the opposite of what most people are doing",
+   "example": "We're bucking the trend by not increasing our prices this year.",
+   "source": "tatoeba",
+   "tatoebaId": 12433695,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brush down",
+   "meaning": "To straighten up one's clothes and to tidy up one's appearance.",
+   "example": "After tripping over, he picked himself up, brushed himself down, and carried on walking.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brush back",
+   "meaning": "to sweep something, like hair, back with the hand",
+   "example": "Mary brushed back her hair from her face.",
+   "source": "tatoeba",
+   "tatoebaId": 6058907,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "broken reed",
+   "meaning": "a weak person who cannot be relied on",
+   "example": "Don't count on him, because he is a broken reed in a crisis.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "broken bird",
+   "meaning": "an emotionally fragile person hurt by past trauma",
+   "example": "Ziri and Rima are like broken birds.",
+   "source": "tatoeba",
+   "tatoebaId": 10231784,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bring up against",
+   "meaning": "to force someone to face a hard problem or truth",
+   "example": "He was brought up against the realities of life.",
+   "source": "tatoeba",
+   "tatoebaId": 300158,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bring to bear",
+   "meaning": "to use something to achieve a result",
+   "example": "The company brought all its resources to bear on fixing the problem.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bring down the house",
+   "meaning": "to get wild applause or laughter from an audience",
+   "example": "His last lecture at Waseda brought down the house.",
+   "source": "tatoeba",
+   "tatoebaId": 274042,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bring a lump to someone's throat",
+   "meaning": "to make someone feel very emotional and close to tears",
+   "example": "The drama brought a lump to my throat.",
+   "source": "tatoeba",
+   "tatoebaId": 50161,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brick up",
+   "meaning": "To become constipated.",
+   "example": "I am going to brick up the window instead of replacing the glass.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brevity is the soul of wit",
+   "meaning": "short and clear speech is often the cleverest",
+   "example": "Brevity is the soul of wit.",
+   "source": "tatoeba",
+   "tatoebaId": 20962,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "break the story",
+   "meaning": "to be the first to report a news story",
+   "example": "He wants to break the story about you and Skura.",
+   "source": "tatoeba",
+   "tatoebaId": 8398336,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "break the fourth wall",
+   "meaning": "when a character speaks directly to the audience",
+   "example": "It is considered bad form for a comic book character to break the fourth wall.",
+   "source": "tatoeba",
+   "tatoebaId": 562724,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "break one's promise",
+   "meaning": "to fail to do what you said you would do",
+   "example": "One must not break one's promise.",
+   "source": "tatoeba",
+   "tatoebaId": 2164332,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "break into a run",
+   "meaning": "to suddenly start running",
+   "example": "Gabor broke into a run.",
+   "source": "tatoeba",
+   "tatoebaId": 11968504,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brave as a lion",
+   "meaning": "very brave and fearless like a lion",
+   "example": "He's strong as a bull and brave as a lion.",
+   "source": "tatoeba",
+   "tatoebaId": 8118380,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brass razoo",
+   "meaning": "a tiny amount of money; used to say you are broke",
+   "example": "I haven't got a brass razoo until payday arrives.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brake check",
+   "meaning": "to brake suddenly to scare the driver behind you",
+   "example": "The tailgater got a brake check and almost hit my car.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "brain dump",
+   "meaning": "a quick, unorganized sharing of everything you know or think",
+   "example": "Your first draft should just be a brain dump.",
+   "source": "tatoeba",
+   "tatoebaId": 8046453,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boy wonder",
+   "meaning": "a very talented young boy or young man",
+   "example": "The young director was hailed as the boy wonder of the film world.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boy off",
+   "meaning": "To verbally abuse or cuss out (a man); to mug off, demean or insult the masculinity of a man.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boy in blue",
+   "meaning": "a police officer",
+   "example": "The boy in blue directed traffic around the accident.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bowl up",
+   "meaning": "to arrive somewhere casually",
+   "example": "Tom bowled up at the party an hour late, smiling.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bottoms up",
+   "meaning": "cheers; a call to drink up",
+   "example": "Everyone raised a glass and shouted, bottoms up!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bosom buddy",
+   "meaning": "a very close friend",
+   "example": "Tom and I are bosom buddies.",
+   "source": "tatoeba",
+   "tatoebaId": 6662488,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "borrow trouble",
+   "meaning": "to worry about trouble that may never happen",
+   "example": "Don't borrow trouble by worrying about the exam before it's announced.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "born to the purple",
+   "meaning": "born into a royal or very rich family",
+   "example": "Born to the purple, she never had to worry about money.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boots on the ground",
+   "meaning": "people who are physically present at the place",
+   "example": "We need boots on the ground to see what is really happening.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "book burning",
+   "meaning": "the public burning of books as a form of censorship",
+   "example": "The town remembered the shameful book burning of that dark era.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "booby prize",
+   "meaning": "a joke prize given to the worst performer",
+   "example": "Tom won the booby prize.",
+   "source": "tatoeba",
+   "tatoebaId": 6369871,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boob window",
+   "meaning": "A hole in clothing, showing a woman's cleavage.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bone out",
+   "meaning": "To leave; to run away.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bombs away",
+   "meaning": "a shout when you drop or jump into something",
+   "example": "The kid yelled bombs away and jumped into the pool.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bomb out",
+   "meaning": "to fail badly or be knocked out of a contest",
+   "example": "He bombed out of the competition in the very first round.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bomb it",
+   "meaning": "to travel very fast",
+   "example": "We were late, so we bombed it down the highway.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bomb around",
+   "meaning": "to drive or ride around without a fixed plan",
+   "example": "We bombed around town on our bikes all summer.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boll weevil",
+   "meaning": "a beetle that eats and ruins cotton plants",
+   "example": "The boll weevil has long plagued cotton crops.",
+   "source": "tatoeba",
+   "tatoebaId": 5354822,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boldly go where no man has gone before",
+   "meaning": "to explore new places or do things nobody has done",
+   "example": "The ship's mission is to boldly go where no man has gone before.",
+   "source": "tatoeba",
+   "tatoebaId": 2436355,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boiling mad",
+   "meaning": "so angry that you are almost shaking",
+   "example": "She was boiling mad when she saw the broken window.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "boil up",
+   "meaning": "To become more excited, intense or exciting.",
+   "example": "Can you boil up the vegetables while I baste the meat?",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bog roll",
+   "meaning": "Toilet paper.",
+   "example": "This week on The Amazing Prize Giveaway Show, the grand prize is 10,000 bog rolls!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "body clock",
+   "meaning": "the body's natural rhythm that controls sleep and waking",
+   "example": "Ignoring feelings of tiredness knocks our body clocks out of kilter.",
+   "source": "tatoeba",
+   "tatoebaId": 10332307,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blur the line",
+   "meaning": "to make the difference between two things less clear",
+   "example": "This blurs the line between news and advertising.",
+   "source": "tatoeba",
+   "tatoebaId": 1820254,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blue streak",
+   "meaning": "a very fast, nonstop stream of talk",
+   "example": "John can really talk a blue streak about Peru.",
+   "source": "tatoeba",
+   "tatoebaId": 52656,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blue note",
+   "meaning": "a slightly flattened note that gives blues music its sad sound",
+   "example": "The singer bent a blue note, giving the song its sad feeling.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blue fire",
+   "meaning": "a fire that burns with a blue color",
+   "example": "Blue fire flickered in the science class when the salt burned.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blow upon",
+   "meaning": "To inform against.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blow the lid off",
+   "meaning": "to reveal a hidden secret or scandal",
+   "example": "The reporter blew the lid off the company's secret plans.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blow the coals",
+   "meaning": "to blow on hot coals to make a fire burn",
+   "example": "He crouched down to blow the coals, hoping to ignite the flames again.",
+   "source": "tatoeba",
+   "tatoebaId": 12917893,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blow someone's skirt up",
+   "meaning": "To appeal to or be pleasing to someone; to be the sort of thing that one enjoys.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blow me down",
+   "meaning": "an exclamation of surprise",
+   "example": "Well, blow me down, I never expected to see you here!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blow chunks",
+   "meaning": "To vomit chunks of undigested food.",
+   "example": "The old version was okay, but the new version blows chunks.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bloody Nora",
+   "meaning": "an exclamation of surprise or annoyance",
+   "example": "Bloody Nora, look at the size of that spider!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blood money",
+   "meaning": "money gained at the cost of other people's lives or suffering",
+   "example": "Drug money and Mafia money are often blood money.",
+   "source": "tatoeba",
+   "tatoebaId": 322285,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blood and ashes",
+   "meaning": "An expression of frustration.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blink first",
+   "meaning": "to be the first to give in or back down",
+   "example": "Neither company wanted to blink first in the price war.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blind leading the blind",
+   "meaning": "A situation in which an unqualified person is attempting to guide, advise, or train others.",
+   "example": "Grandma teaching you to drive is like the blind leading the blind.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blind bit",
+   "meaning": "the smallest amount at all",
+   "example": "It doesn't make a blind bit of difference.",
+   "source": "tatoeba",
+   "tatoebaId": 5154579,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blind alley",
+   "meaning": "a course of action that leads nowhere",
+   "example": "The investigation hit a blind alley when the only witness left town.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blimey O'Riley",
+   "meaning": "an exclamation of surprise",
+   "example": "Blimey O'Riley, that is the biggest cake I've ever seen!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bless my soul",
+   "meaning": "an exclamation of surprise",
+   "example": "Bless my soul, is that really you after all these years?",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blaze up",
+   "meaning": "to suddenly burn more brightly",
+   "example": "A fire was seen to blaze up far away.",
+   "source": "tatoeba",
+   "tatoebaId": 25836,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blaze away",
+   "meaning": "to burn or shine strongly and steadily",
+   "example": "The fire blazed away all night in the old stove.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blast from the past",
+   "meaning": "someone or something from the past that brings back memories",
+   "example": "That song was a real blast from the past.",
+   "source": "tatoeba",
+   "tatoebaId": 13849436,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blare out",
+   "meaning": "to sound very loudly",
+   "example": "Loud music blared out from the car window.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blank out",
+   "meaning": "To become blank.",
+   "example": "He removed the paper from the heat, and the paper blanked out.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blank on",
+   "meaning": "To be temporarily unable to remember (a particular fact).",
+   "example": "I’m blanking on her name right now.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "blank check",
+   "meaning": "complete freedom to spend money or act as you wish",
+   "example": "The studio gave the director a blank check to make his film.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black stuff",
+   "meaning": "The drink Guinness.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black gold",
+   "meaning": "crude oil, seen as very valuable",
+   "example": "The country grew rich from the black gold under its desert.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black flag",
+   "meaning": "a black flag used in racing to call a driver in",
+   "example": "The official waved the black flag to call the driver into the pits.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black dragon",
+   "meaning": "A hyper-melanistic (all black) Asian water monitor.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black dark",
+   "meaning": "total darkness at night with no light",
+   "example": "Ziri was lost in the pitch black dark.",
+   "source": "tatoeba",
+   "tatoebaId": 10764628,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black cab",
+   "meaning": "An officially licensed taxi in London, now particularly those made by LTI or the London EV Company.",
+   "example": "Black cabs may be more expensive than ubers, but their drivers are required to pass the Knowledge.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "black art",
+   "meaning": "A process that is esoteric or difficult to master.",
+   "example": "Operating a hand card punch was something of a black art.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bite the biscuit",
+   "meaning": "To die.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bish bash bosh",
+   "meaning": "used to say a task was done quickly and easily",
+   "example": "Bish bash bosh, we managed it.",
+   "source": "tatoeba",
+   "tatoebaId": 13426741,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "birthday buddy",
+   "meaning": "a person who shares your birthday",
+   "example": "Lena and I are birthday buddies, so we celebrate together every year.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "birds of a feather flock together",
+   "meaning": "people with similar interests tend to spend time together",
+   "example": "Birds of a feather flock together.",
+   "source": "tatoeba",
+   "tatoebaId": 280288,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "biological clock",
+   "meaning": "The perceived time limit of human fertility, especially for women, evoking pressure to conceive children before reproductive ability declines with age.",
+   "example": "Her biological clock is ticking.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bingo card",
+   "meaning": "a card used to play the game of bingo",
+   "example": "She marked another number on her bingo card and smiled.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bill up",
+   "meaning": "To roll up a marijuana cigarette.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big-ticket item",
+   "meaning": "an expensive thing to buy",
+   "example": "A new car is a big-ticket item, so we save for years.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big wow",
+   "meaning": "a sarcastic way to say you are not impressed",
+   "example": "A free pen with your purchase? Big wow.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big whoop",
+   "meaning": "so what; I don't care",
+   "example": "You got a B? Big whoop, I got an A.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big ticket",
+   "meaning": "a very expensive purchase or cost",
+   "example": "Buying a house is the big ticket expense in most people's lives.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big things come in small packages",
+   "meaning": "small things can be very valuable or powerful",
+   "example": "Big things come in small packages.",
+   "source": "tatoeba",
+   "tatoebaId": 717576,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big shop",
+   "meaning": "a large grocery shopping trip for the week",
+   "example": "We do the big shop on Saturdays so the fridge stays full.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big rig",
+   "meaning": "A large truck, an 18-wheeler.",
+   "example": "Driving on the interstate at night, you will see less traffic, but more big rigs.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big pregnant",
+   "meaning": "very far along in pregnancy",
+   "example": "Rima spent her months in prison with a big pregnant belly.",
+   "source": "tatoeba",
+   "tatoebaId": 11868850,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big noise",
+   "meaning": "an important and powerful person",
+   "example": "He is a big noise at the TV network, and everyone listens to him.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big fish in a small pond",
+   "meaning": "an important person in a small place or group",
+   "example": "I'm a big fish in a small pond.",
+   "source": "tatoeba",
+   "tatoebaId": 6601326,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big fish in a little pond",
+   "meaning": "an important person in a small place or group",
+   "example": "He's just a big fish in a little pond.",
+   "source": "tatoeba",
+   "tatoebaId": 2283897,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big fish eat little fish",
+   "meaning": "stronger people or companies tend to dominate weaker ones",
+   "example": "Big fish eat little fish.",
+   "source": "tatoeba",
+   "tatoebaId": 7772868,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big cheese",
+   "meaning": "A very important figure, especially a high-ranking person in an organization.",
+   "example": "He’ll be meeting with the big cheese first thing tomorrow, to present his proposal.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big bucks",
+   "meaning": "Lots of money.",
+   "example": "The new managing director must be making big bucks after his promotion.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "big as life",
+   "meaning": "in person and clearly present",
+   "example": "I turned around and there he was, big as life, at the door.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beyond the grave",
+   "meaning": "after a person has died",
+   "example": "Tom heard John talking to him from beyond the grave.",
+   "source": "tatoeba",
+   "tatoebaId": 12827411,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beyond the call of duty",
+   "meaning": "more than what duty requires",
+   "example": "He went above and beyond the call of duty.",
+   "source": "tatoeba",
+   "tatoebaId": 539157,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beyond dispute",
+   "meaning": "certain and not open to argument",
+   "example": "Her talent is beyond dispute, and everyone agrees she sings best.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beyond a reasonable doubt",
+   "meaning": "so certain that no sensible person could doubt it",
+   "example": "Tom's guilt will be difficult to prove beyond a reasonable doubt.",
+   "source": "tatoeba",
+   "tatoebaId": 11606702,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beware of Greeks bearing gifts",
+   "meaning": "do not trust an enemy who offers you something nice",
+   "example": "Beware of Greeks bearing gifts.",
+   "source": "tatoeba",
+   "tatoebaId": 2906901,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "between two stools",
+   "meaning": "caught between two options and fitting neither",
+   "example": "Torn between two jobs, he fell between two stools and got neither.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "better than a poke in the eye",
+   "meaning": "not great, but better than nothing",
+   "example": "The small bonus isn't much, but it's better than a poke in the eye.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "better an egg today than a hen tomorrow",
+   "meaning": "a sure small gain now is better than a bigger maybe later",
+   "example": "Better an egg today than a hen tomorrow.",
+   "source": "tatoeba",
+   "tatoebaId": 393884,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "best thing since sliced pan",
+   "meaning": "something excellent and very useful",
+   "example": "It's the best thing since sliced pan.",
+   "source": "tatoeba",
+   "tatoebaId": 5632660,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "best girl",
+   "meaning": "your favorite female character in a story or show",
+   "example": "Of all the characters in the anime, she is my best girl.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "best boy",
+   "meaning": "the assistant to the head electrician on a film crew",
+   "example": "The best boy on the film crew helped the gaffer set up the lights.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bendy bus",
+   "meaning": "a long bus with a bending middle section",
+   "example": "The Mayor of London doesn't like bendy buses.",
+   "source": "tatoeba",
+   "tatoebaId": 1495115,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bend to someone's will",
+   "meaning": "to give in to what someone wants",
+   "example": "The villain tried to make the whole town bend to his will.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "belt out",
+   "meaning": "To sing (a song) loudly; to emit (music) loudly.",
+   "example": "He belted out Sweet Child of Mine at the karaoke.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "below decks",
+   "meaning": "in the lower part of a ship under the main deck",
+   "example": "The sailors slept below decks while the storm raged outside.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "belly up",
+   "meaning": "Dead or defunct.",
+   "example": "After several financial failures, the organization went belly up.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "belly of the beast",
+   "meaning": "the heart of a dangerous or hostile place",
+   "example": "The spy walked right into the belly of the beast, the enemy headquarters.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "belly itcher",
+   "meaning": "A lazy or slow-moving person.",
+   "example": "We want a pitcher, not a belly itcher!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "believe you me",
+   "meaning": "used to say strongly that you are telling the truth",
+   "example": "Believe you me, that test will be harder than you think.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "behind every great man is a great woman",
+   "meaning": "a successful man is helped by a supportive woman",
+   "example": "Behind every great man is a great woman.",
+   "source": "tatoeba",
+   "tatoebaId": 7021177,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beer gut",
+   "meaning": "a round belly caused by drinking beer",
+   "example": "Years of heavy drinking has left John with a beer gut.",
+   "source": "tatoeba",
+   "tatoebaId": 271063,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beep out",
+   "meaning": "to cover a word with a beep sound",
+   "example": "The TV channel will beep out any bad words in the show.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "been there, done that",
+   "meaning": "An assertion that the speaker has personal experience or knowledge of a particular place or topic and is not too keen on revisiting or redoing it again.",
+   "example": "No, I don't wanna go paragliding. Been there, done that. I found it awful.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beef out",
+   "meaning": "To convert steer to beef; to slaughter cows, etc.",
+   "example": "We'll get some money if we beef out those cows.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "because reasons",
+   "meaning": "used to give a vague or unexplained reason",
+   "example": "Why did she leave early? Because reasons.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "because one can",
+   "meaning": "used when you do something for no special reason",
+   "example": "Why climb that mountain? Because you can.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beaver away",
+   "meaning": "To work hard at a task.",
+   "example": "She won't be going out much, as she's beavering away on her thesis.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beauty is in the eye of the beholder",
+   "meaning": "beauty is a matter of personal opinion",
+   "example": "Beauty is in the eye of the beholder.",
+   "source": "tatoeba",
+   "tatoebaId": 393871,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beat up on",
+   "meaning": "To hurt someone by hitting or kicking them many times.",
+   "example": "She beat up on me pretty bad.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beat the drum for",
+   "meaning": "to speak up in support of something and promote it",
+   "example": "Tom has been beating the drum for the project.",
+   "source": "tatoeba",
+   "tatoebaId": 37265,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beat the bushes",
+   "meaning": "to search very thoroughly for something",
+   "example": "The policemen beat the bushes all day to find a lost child.",
+   "source": "tatoeba",
+   "tatoebaId": 323485,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beat someone's brains out",
+   "meaning": "To beat someone very severely (especially in the head).",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beat cop",
+   "meaning": "a police officer who walks the streets on patrol",
+   "example": "Tom is a beat cop.",
+   "source": "tatoeba",
+   "tatoebaId": 12102277,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "beast of burden",
+   "meaning": "A person who is mistreated by being inappropriately treated like a servant.",
+   "example": "Get it yourself. I'm not your beast of burden.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "be there or be square",
+   "meaning": "Used to encourage someone to attend an event.",
+   "example": "There's a huge party on Saturday night; be there or be square.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "be still my heart",
+   "meaning": "used to calm yourself when excited by someone attractive",
+   "example": "Be still my heart, he just smiled at me!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "be one's own worst enemy",
+   "meaning": "to harm your own chances or interests",
+   "example": "He keeps sabotaging his own chances; he's his own worst enemy.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "be mother",
+   "meaning": "To pour out tea for others.",
+   "example": "Ah, here are the cakes and tea; shall I be mother?",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bawl out",
+   "meaning": "To have a serious argument accompanied by shouting.",
+   "example": "The teacher angrily bawled out my name.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "battle axe",
+   "meaning": "A domineering, antagonistic woman.",
+   "example": "My mother-in-law is a real battle axe.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "baruch Hashem",
+   "meaning": "a way of saying thank God",
+   "example": "Baruch Hashem, the baby was born healthy.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "barrel of monkeys",
+   "meaning": "Someone or something very amusing or funny, fun, mischievous, etc.",
+   "example": "He thinks he’s a barrel of monkeys, but he’s not particularly entertaining.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "barrel of laughs",
+   "meaning": "A great amount of enjoyment or entertainment, or something or someone that provides this.",
+   "example": "We went to a karaoke bar and had a barrel of laughs.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "banner year",
+   "meaning": "An especially fruitful year; a year of exceptional production.",
+   "example": "1965 was a banner year for the company; it produced a million widgets for the first time.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bang up",
+   "meaning": "Good, superior, excellent.",
+   "example": "He's doing a bang up job.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bang away",
+   "meaning": "to strike or hit repeatedly",
+   "example": "I've been banging away at the essay for ages, but it still isn't finished.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bane of someone's life",
+   "meaning": "a constant source of annoyance in your life",
+   "example": "This cat is the bane of my life.",
+   "source": "tatoeba",
+   "tatoebaId": 6954711,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "band-aid solution",
+   "meaning": "a temporary or weak fix for a bigger problem",
+   "example": "The new healthcare reform is nothing but a band-aid solution.",
+   "source": "tatoeba",
+   "tatoebaId": 4292850,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "banana split",
+   "meaning": "a dessert of ice cream and toppings served on a banana",
+   "example": "I ordered a banana split.",
+   "source": "tatoeba",
+   "tatoebaId": 10590472,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "balls of steel",
+   "meaning": "Courage, audacity.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ballpark figure",
+   "meaning": "An educated guess or estimation within acceptable bounds.",
+   "example": "No more stalling. Give me a ballpark figure of our projected losses.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "balancing act",
+   "meaning": "the effort to manage many competing demands",
+   "example": "It's a tough balancing act.",
+   "source": "tatoeba",
+   "tatoebaId": 5738080,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bag of nerves",
+   "meaning": "a very nervous person",
+   "example": "Tom is a bag of nerves.",
+   "source": "tatoeba",
+   "tatoebaId": 11935642,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bag of bones",
+   "meaning": "a very thin person or animal",
+   "example": "William is a bag of bones.",
+   "source": "tatoeba",
+   "tatoebaId": 9018648,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bad trip",
+   "meaning": "An acute adverse psychological reaction to the effects produced under the influence of psychoactive substances, namely hallucinogens.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bad show",
+   "meaning": "Used to express disappointment.",
+   "example": "You didn't get the chores done? Bad show!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bad money drives out good",
+   "meaning": "bad things push out good things when both are in use",
+   "example": "Bad money drives out good.",
+   "source": "tatoeba",
+   "tatoebaId": 28589,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "bad business",
+   "meaning": "an unpleasant or troublesome situation",
+   "example": "However you look at it, it's a bad business.",
+   "source": "tatoeba",
+   "tatoebaId": 8988425,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "backhanded compliment",
+   "meaning": "an insult that sounds like praise",
+   "example": "The English teacher uses subtle, backhanded compliments that undermine the non-native speakers' abilities.",
+   "source": "tatoeba",
+   "tatoebaId": 11774219,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "back the wrong horse",
+   "meaning": "to support a person or plan that fails",
+   "example": "You're backing the wrong horse.",
+   "source": "tatoeba",
+   "tatoebaId": 3723438,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "baby powder",
+   "meaning": "a soft powder used on babies' skin",
+   "example": "John bought some baby powder.",
+   "source": "tatoeba",
+   "tatoebaId": 11529988,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "baby bump",
+   "meaning": "the rounded belly of a pregnant woman",
+   "example": "He noticed her baby bump.",
+   "source": "tatoeba",
+   "tatoebaId": 10663186,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "aye aye, Sir",
+   "meaning": "a reply meaning you understand and will obey",
+   "example": "Aye aye, sir! said the sailor, and he began to scrub the deck.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "aye aye",
+   "meaning": "a reply meaning you understand and will obey",
+   "example": "Aye aye, Captain, we'll set sail at dawn!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "axe murderer",
+   "meaning": "Any incredibly dangerous person.",
+   "example": "I'll text you after my date is over so you know he wasn't an axe murderer.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "away with the fairies",
+   "meaning": "dazed or daydreaming and not paying attention",
+   "example": "Tom was away with the fairies for a while when he woke up after his surgery.",
+   "source": "tatoeba",
+   "tatoebaId": 3536083,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "avoid like the plague",
+   "meaning": "To evade or shun, if at all possible.",
+   "example": "Cliché should be avoided like the plague.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "average bear",
+   "meaning": "The norm; an average person; Used in comparisons",
+   "example": "She's no smarter than the average bear.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "au contraire",
+   "meaning": "on the contrary",
+   "example": "You think it's easy? Au contraire, it took me years.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "attack dog",
+   "meaning": "a dog trained to attack on command",
+   "example": "The guard kept an attack dog to protect the warehouse.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at variance",
+   "meaning": "in a state of disagreement",
+   "example": "His story is at variance with what the witnesses said.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at the soonest",
+   "meaning": "not any earlier than a given time",
+   "example": "You should do that at the soonest possible opportunity.",
+   "source": "tatoeba",
+   "tatoebaId": 11642129,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at the money",
+   "meaning": "when an option's price equals the market price",
+   "example": "The option is at the money, so exercising it brings no profit or loss.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at scale",
+   "meaning": "On a large scale: involving large amounts or volumes of something.",
+   "example": "This manufacturing process is fine for a cottage industry, but it can't be done at scale.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at pleasure",
+   "meaning": "whenever one wishes",
+   "example": "The king could dismiss his ministers at pleasure.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at pains",
+   "meaning": "Making careful effort (to).",
+   "example": "The agency has been at pains to stress that its decisions are still based on sound science.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at odd times",
+   "meaning": "at unexpected times",
+   "example": "I only ride a bicycle at odd times.",
+   "source": "tatoeba",
+   "tatoebaId": 282746,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at dark",
+   "meaning": "at the time when night begins",
+   "example": "The farmers head home at dark when they can no longer see.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at command",
+   "meaning": "ready to be used",
+   "example": "The pilot had every tool at command for the emergency landing.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at any given moment",
+   "meaning": "at any point in time",
+   "example": "At any given moment, there are perhaps eight francium atoms in the whole of the earth.",
+   "source": "tatoeba",
+   "tatoebaId": 2136324,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at all points",
+   "meaning": "completely and in every way",
+   "example": "Protect yourself at all points.",
+   "source": "tatoeba",
+   "tatoebaId": 280164,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at a stand",
+   "meaning": "In a state of confusion or uncertainty; undecided what to do next.",
+   "example": "Now I am quite at a stand.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at a push",
+   "meaning": "if really necessary, with some difficulty",
+   "example": "I could do it at a push, but it'd be better if Dean did it.",
+   "source": "tatoeba",
+   "tatoebaId": 11940072,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at a profit",
+   "meaning": "so as to earn money from it",
+   "example": "Rebellion it always sells at a profit.",
+   "source": "tatoeba",
+   "tatoebaId": 282760,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at a premium",
+   "meaning": "Above par value.",
+   "example": "Disk space on that server is at a premium.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "at a draught",
+   "meaning": "in one single swallow",
+   "example": "He drank the whole glass at a draught.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "astral plane",
+   "meaning": "A Unicode plane (range of code points) above the Basic Multilingual Plane; any plane beyond U+FFFF.",
+   "example": "Emoji are in the astral plane.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "assume the mantle",
+   "meaning": "to take over a role and its responsibilities",
+   "example": "After the founder retired, her daughter assumed the mantle of CEO.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "asphalt jungle",
+   "meaning": "a big city seen as harsh and unwelcoming",
+   "example": "Welcome to the asphalt jungle!",
+   "source": "tatoeba",
+   "tatoebaId": 5073448,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ask a stupid question, get a stupid answer",
+   "meaning": "a silly question gets a silly answer",
+   "example": "Ask a stupid question, get a stupid answer.",
+   "source": "tatoeba",
+   "tatoebaId": 13833883,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as you sow, so shall you reap",
+   "meaning": "you get back what you give out",
+   "example": "As you sow, so shall you reap.",
+   "source": "tatoeba",
+   "tatoebaId": 406268,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as the next guy",
+   "meaning": "Alternative form of as the next person.",
+   "example": "I like reading as much as the next guy.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as the day is long",
+   "meaning": "to a very high degree",
+   "example": "He was as honest as the day is long.",
+   "source": "tatoeba",
+   "tatoebaId": 9464670,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as the case may be",
+   "meaning": "depending on the situation",
+   "example": "This medicine will do you good or harm, as the case may be.",
+   "source": "tatoeba",
+   "tatoebaId": 56553,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as per",
+   "meaning": "Ellipsis of as per usual.",
+   "example": "As per Captain Smith, no midshipman shall sit or linger in this area.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as above, so below",
+   "meaning": "what happens above is mirrored below",
+   "example": "The wizard whispered, as above, so below, and raised his staff.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as I live and breathe",
+   "meaning": "used to show surprise at seeing something or someone",
+   "example": "Well, as I live and breathe, if it isn't my old teacher!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "as God intended",
+   "meaning": "in the natural and proper way",
+   "example": "She loved walking barefoot on the beach, just as God intended.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "artful dodger",
+   "meaning": "a clever person who avoids trouble",
+   "example": "The boy was an artful dodger who always slipped out of trouble.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "art is long, life is short",
+   "meaning": "art lasts longer than a human life",
+   "example": "Art is long, life is short.",
+   "source": "tatoeba",
+   "tatoebaId": 238435,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "arrow point",
+   "meaning": "the sharp tip of an arrow",
+   "example": "The archaeologist found a stone arrow point in the field.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "are you allergic to any medications",
+   "meaning": "a question doctors ask about medicine allergies",
+   "example": "Are you allergic to any medications?",
+   "source": "tatoeba",
+   "tatoebaId": 4014533,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "are you a man or a mouse",
+   "meaning": "are you brave or a coward",
+   "example": "Are you a man or a mouse?",
+   "source": "tatoeba",
+   "tatoebaId": 9358846,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "apropos of nothing",
+   "meaning": "for no apparent reason or connection",
+   "example": "Apropos of nothing, he asked if I had ever seen a whale.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "apple-pie order",
+   "meaning": "a very neat and tidy state",
+   "example": "Her sewing basket, dresser drawers and pantry shelves are all systematically arranged in apple-pie order.",
+   "source": "tatoeba",
+   "tatoebaId": 847260,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "apple polisher",
+   "meaning": "someone who flatters a boss to gain favor",
+   "example": "Nobody trusts the apple polisher who flatters the boss all day.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "apple and pears",
+   "meaning": "Alternative form of apples and pears (“stairs”).",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "appearances are deceptive",
+   "meaning": "you cannot judge by looks alone",
+   "example": "Appearances are deceptive; the shy boy turned out to be a champion.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "anyplace else",
+   "meaning": "any other place",
+   "example": "Is there anyplace else you want to go?",
+   "source": "tatoeba",
+   "tatoebaId": 10784722,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "any port in a storm",
+   "meaning": "in a crisis, accept any help you can get",
+   "example": "Any port in a storm.",
+   "source": "tatoeba",
+   "tatoebaId": 325292,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "any old thing",
+   "meaning": "anything at all",
+   "example": "Any old thing will do.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "any old how",
+   "meaning": "carelessly, without any thought or order",
+   "example": "He does everything any old how, and that's how things then turn out.",
+   "source": "tatoeba",
+   "tatoebaId": 11180942,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "any day of the week",
+   "meaning": "Synonym of any day.",
+   "example": "He calls himself a sprinter? I could outrun him any day of the week!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "another day, another dollar",
+   "meaning": "another ordinary day of working for money",
+   "example": "Tired after work, he sighed and said, another day, another dollar.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "and then everyone on the bus clapped",
+   "meaning": "used to doubt a story that sounds too good to be true",
+   "example": "He says he stopped the thief, and then everyone on the bus clapped.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "and that's flat",
+   "meaning": "and that is final",
+   "example": "I'm not going to the party, and that's flat!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "and nothing of value was lost",
+   "meaning": "used to celebrate the loss of something unwanted",
+   "example": "And nothing of value was lost.",
+   "source": "tatoeba",
+   "tatoebaId": 13450220,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "and no mistake",
+   "meaning": "certainly, without any doubt",
+   "example": "He is a fool, and no mistake.",
+   "source": "tatoeba",
+   "tatoebaId": 294778,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "and have done with it",
+   "meaning": "to finish something quickly so it is over",
+   "example": "Let's start at once and have done with it.",
+   "source": "tatoeba",
+   "tatoebaId": 52077,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "and another thing",
+   "meaning": "used to add one more point in a talk",
+   "example": "And another thing, do you play the violin?",
+   "source": "tatoeba",
+   "tatoebaId": 3654038,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "an army marches on its stomach",
+   "meaning": "soldiers need good food to do their work",
+   "example": "An army marches on its stomach.",
+   "source": "tatoeba",
+   "tatoebaId": 3501290,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "an Englishman's home is his castle",
+   "meaning": "your home is your private safe place",
+   "example": "An Englishman's home is his castle.",
+   "source": "tatoeba",
+   "tatoebaId": 66583,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "amber light",
+   "meaning": "a yellow traffic light",
+   "example": "The driver slowed down when the amber light came on.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "am I under arrest",
+   "meaning": "a question asking if the police are arresting you",
+   "example": "The man calmly asked the officer, am I under arrest?",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "always already",
+   "meaning": "from the very beginning and by nature",
+   "example": "Language is always already shaped by the culture around us.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "always a bridesmaid, never a bride",
+   "meaning": "always close to success but never succeeding",
+   "example": "Always a bridesmaid, never a bride.",
+   "source": "tatoeba",
+   "tatoebaId": 11747421,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "alternative lifestyle",
+   "meaning": "Homosexuality, or other LGBT identity or behavior.",
+   "example": "Since getting divorced, I’ve been going to bathhouses because I’m interested in exploring an alternative lifestyle.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "alpha and omega",
+   "meaning": "the beginning and the end",
+   "example": "A fireplace is a family hearth, the alpha and omega of comfort and home.",
+   "source": "tatoeba",
+   "tatoebaId": 10102136,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all things to all people",
+   "meaning": "someone who tries to please everyone",
+   "example": "Tom tries to be all things to all people.",
+   "source": "tatoeba",
+   "tatoebaId": 13411860,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all things to all men",
+   "meaning": "someone who tries to please everyone",
+   "example": "Don't try to be all things to all men.",
+   "source": "tatoeba",
+   "tatoebaId": 282679,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all things come to those who wait",
+   "meaning": "if you are patient, good things will come",
+   "example": "All things come to those who wait.",
+   "source": "tatoeba",
+   "tatoebaId": 3501285,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all the world's a stage",
+   "meaning": "people play roles in life like actors on stage",
+   "example": "All the world's a stage, and all the men and women merely players.",
+   "source": "tatoeba",
+   "tatoebaId": 2887350,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all that and a bag of chips",
+   "meaning": "Something very special.",
+   "example": "She's all that and a bag of chips!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all rights reserved",
+   "meaning": "the creator keeps all legal rights to the work",
+   "example": "The book's last page says all rights reserved by the publisher.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all publicity is good publicity",
+   "meaning": "any attention for you is good, even if it's negative",
+   "example": "All publicity is good publicity.",
+   "source": "tatoeba",
+   "tatoebaId": 10786635,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all mouth and no trousers",
+   "meaning": "someone who talks big but does nothing",
+   "example": "You're all mouth and no trousers.",
+   "source": "tatoeba",
+   "tatoebaId": 12204453,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all is fish that comes to the net",
+   "meaning": "you can use anything that comes your way",
+   "example": "All's fish that comes to the net.",
+   "source": "tatoeba",
+   "tatoebaId": 323563,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all in good time",
+   "meaning": "At a suitable moment in time.",
+   "example": "Don't worry! I'm sure it will arrive all in good time.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all hope abandon ye who enter here",
+   "meaning": "a warning that a place is hopeless and grim",
+   "example": "All hope abandon ye who enter here.",
+   "source": "tatoeba",
+   "tatoebaId": 2082720,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all hat and no cattle",
+   "meaning": "someone who talks big but has little to show",
+   "example": "He's all hat and no cattle.",
+   "source": "tatoeba",
+   "tatoebaId": 13233344,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all hands on deck",
+   "meaning": "everyone must help right now",
+   "example": "The kitchen is packed tonight, so it's all hands on deck!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all good in the hood",
+   "meaning": "Everything is all right; no problem; used to reassure someone.",
+   "example": "\"Sorry about nearly breaking your vase, Carl.\" \"I don't mind, man. All good in the hood.\"",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all fingers and thumbs",
+   "meaning": "Of a person, clumsy or awkward.",
+   "example": "He tried to tie his shoelace but was all fingers and thumbs due to his nervousness.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all eyes are on",
+   "meaning": "everyone is watching someone or something",
+   "example": "All eyes are on the young goalkeeper as the final penalty begins.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all cats are gray in the dark",
+   "meaning": "in the dark, differences are hard to see",
+   "example": "All cats are gray in the dark.",
+   "source": "tatoeba",
+   "tatoebaId": 10961032,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "all cats are beautiful",
+   "meaning": "A supposed expansion of the acronym ACAB (“all cops are bastards”).",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "alack and alas",
+   "meaning": "used to express sadness or regret",
+   "example": "Alack and alas, the last piece of cake is gone!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "air one's dirty linen in public",
+   "meaning": "to discuss private problems where everyone can hear",
+   "example": "One does not air one's dirty linen in public.",
+   "source": "tatoeba",
+   "tatoebaId": 13252519,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "air off",
+   "meaning": "To speak loudly.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ain't that the truth",
+   "meaning": "used to agree that something is sadly true",
+   "example": "Money doesn't buy happiness. Ain't that the truth.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ahead of the curve",
+   "meaning": "doing better or earlier than others",
+   "example": "The startup stayed ahead of the curve by adopting new tools early.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ah ah ah",
+   "meaning": "used to say not so fast or stop",
+   "example": "Ah ah ah, no touching the cake before dinner!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "agreement in principle",
+   "meaning": "a basic agreement on main points before details are settled",
+   "example": "The two sides must reach an agreement in principle by the end of June.",
+   "source": "tatoeba",
+   "tatoebaId": 3637895,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "agony aunt",
+   "meaning": "Synonym of advice columnist, a writer of an advice column in a newspaper or other periodical, especially an actually or assumed female writer of such a column.",
+   "example": "You should write in to the agony aunt; she'll sort it out for you.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "age is just a number",
+   "meaning": "age is not important",
+   "example": "Age is just a number.",
+   "source": "tatoeba",
+   "tatoebaId": 5753569,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "age before beauty",
+   "meaning": "older people should go first",
+   "example": "Age before beauty, he joked, letting his grandmother go in first.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "against the run of play",
+   "meaning": "in a way that is opposite to how the game was going",
+   "example": "They scored against the run of play.",
+   "source": "tatoeba",
+   "tatoebaId": 9182551,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "after us the deluge",
+   "meaning": "I don't care what happens after I'm gone",
+   "example": "The king shrugged and said, after us the deluge.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "after a while, crocodile",
+   "meaning": "see you later",
+   "example": "Bye now, everyone! After a while, crocodile!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "after Saturday comes Sunday",
+   "meaning": "A phrase sometimes attributed to fundamentalist Muslims, implying that they wish to kill the Jews, whose sabbath is Saturday, and then the Christians, whose sabbath is Su",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "affair partner",
+   "meaning": "A person with whom one is having an extramarital or unfaithful relationship; the third party in an affair.",
+   "example": "Many individuals in infidelity recovery forums refer to the third party as the affair partner.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "adult movie",
+   "meaning": "A pornographic film.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "adult language",
+   "meaning": "rude or swear words in a show",
+   "example": "The film has adult language, so it isn't for young children.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ad out",
+   "meaning": "advantage to the receiver",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ad hominem",
+   "meaning": "A personal attack.",
+   "example": "Well that's an ad hominem argument.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ad absurdum",
+   "meaning": "to an absurd, ridiculous extreme",
+   "example": "He took the argument ad absurdum until everyone laughed.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "actions have consequences",
+   "meaning": "what you do leads to results, good or bad",
+   "example": "Remember, actions have consequences, so think before you speak.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "action stations",
+   "meaning": "a state of urgent, busy preparation",
+   "example": "When the guests arrived, it was action stations in the kitchen.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "act of Congress",
+   "meaning": "An authorization that is extremely difficult to obtain, especially in a timely fashion.",
+   "example": "Does it take an act of Congress just to get a stop sign on a corner?",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "across country",
+   "meaning": "from one side of the country to the other",
+   "example": "He didn't bother with paths, instead going across country.",
+   "source": "tatoeba",
+   "tatoebaId": 8855986,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "acid test",
+   "meaning": "a hard test of how good something is",
+   "example": "The final match will be the acid test of the new team.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "accidents will happen in the best regulated families",
+   "meaning": "accidents can happen to anyone, even careful people",
+   "example": "Accidents will happen in the best-regulated families.",
+   "source": "tatoeba",
+   "tatoebaId": 36724,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "absence makes the heart grow fonder",
+   "meaning": "being apart makes you love someone more",
+   "example": "Absence makes the heart grow fonder.",
+   "source": "tatoeba",
+   "tatoebaId": 22559,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "abandon hope, all ye who enter here",
+   "meaning": "a warning that a place has no hope",
+   "example": "Abandon hope, all ye who enter here.",
+   "source": "tatoeba",
+   "tatoebaId": 712345,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "abandon all hope, ye who enter here",
+   "meaning": "a warning that a place has no hope",
+   "example": "Abandon all hope, ye who enter here.",
+   "source": "tatoeba",
+   "tatoebaId": 1386127,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "ab off",
+   "meaning": "To abseil down a mountain.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a woman's work is never done",
+   "meaning": "housework never ends",
+   "example": "A woman's work is never done.",
+   "source": "tatoeba",
+   "tatoebaId": 3387126,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a watched pot never boils",
+   "meaning": "waiting for something makes it seem slower",
+   "example": "A watched pot never boils.",
+   "source": "tatoeba",
+   "tatoebaId": 275309,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a rising tide lifts all boats",
+   "meaning": "when things improve, everyone benefits",
+   "example": "A rising tide lifts all boats.",
+   "source": "tatoeba",
+   "tatoebaId": 1804018,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a problem shared is a problem halved",
+   "meaning": "sharing a problem makes it easier to solve",
+   "example": "A problem shared is a problem halved.",
+   "source": "tatoeba",
+   "tatoebaId": 3414156,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a pox on",
+   "meaning": "a curse on something annoying",
+   "example": "A pox on this slow computer, it froze again!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a posteriori",
+   "meaning": "based on experience and observation, not theory",
+   "example": "Philosophers distinguish between a priori and a posteriori knowledge.",
+   "source": "tatoeba",
+   "tatoebaId": 5153393,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a plague o' both your houses",
+   "meaning": "a curse on both sides of an argument",
+   "example": "A plague o' both your houses!",
+   "source": "tatoeba",
+   "tatoebaId": 13125896,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a penny saved is a penny gained",
+   "meaning": "saving money is as good as earning it",
+   "example": "A penny saved is a penny gained.",
+   "source": "tatoeba",
+   "tatoebaId": 6032274,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a penny saved is a penny earned",
+   "meaning": "saving money is as good as earning it",
+   "example": "A penny saved is a penny earned.",
+   "source": "tatoeba",
+   "tatoebaId": 73206,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a nod is as good as a wink",
+   "meaning": "a small hint is enough for someone to understand",
+   "example": "A nod is as good as a wink to a blind horse.",
+   "source": "tatoeba",
+   "tatoebaId": 323561,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a new broom sweeps clean",
+   "meaning": "new leaders often make big changes",
+   "example": "A new broom sweeps clean.",
+   "source": "tatoeba",
+   "tatoebaId": 423268,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a mite",
+   "meaning": "a little; slightly",
+   "example": "The soup is a mite too salty for my taste.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a miss is as good as a mile",
+   "meaning": "failing by a little is still failing",
+   "example": "A miss is as good as a mile.",
+   "source": "tatoeba",
+   "tatoebaId": 27854,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a man's home is his castle",
+   "meaning": "your home is your private and safe place",
+   "example": "A man's home is his castle.",
+   "source": "tatoeba",
+   "tatoebaId": 3387124,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a magician never reveals his secrets",
+   "meaning": "a trick maker will not explain how it was done",
+   "example": "A magician never reveals his secrets.",
+   "source": "tatoeba",
+   "tatoebaId": 10169153,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a little pot is soon hot",
+   "meaning": "small people get angry easily",
+   "example": "A little pot is soon hot.",
+   "source": "tatoeba",
+   "tatoebaId": 267662,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a little knowledge is a dangerous thing",
+   "meaning": "knowing a little can lead to mistakes",
+   "example": "A little knowledge is a dangerous thing.",
+   "source": "tatoeba",
+   "tatoebaId": 271877,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a lie has no legs",
+   "meaning": "lies are always found out",
+   "example": "A lie has no legs.",
+   "source": "tatoeba",
+   "tatoebaId": 412420,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a hungry man is an angry man",
+   "meaning": "hungry people get angry easily",
+   "example": "A hungry man is an angry man.",
+   "source": "tatoeba",
+   "tatoebaId": 52299,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a house divided against itself cannot stand",
+   "meaning": "a group that fights within itself will fall apart",
+   "example": "A house divided against itself cannot stand.",
+   "source": "tatoeba",
+   "tatoebaId": 1040736,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a good deed is its own reward",
+   "meaning": "doing good is its own reward",
+   "example": "A good deed is its own reward.",
+   "source": "tatoeba",
+   "tatoebaId": 2929265,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a good conscience is a soft pillow",
+   "meaning": "a clear conscience helps you sleep well",
+   "example": "A good conscience is a soft pillow.",
+   "source": "tatoeba",
+   "tatoebaId": 268988,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a good beginning makes a good ending",
+   "meaning": "a good start leads to a good result",
+   "example": "A good beginning makes a good ending.",
+   "source": "tatoeba",
+   "tatoebaId": 245536,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a friend in need is a friend indeed",
+   "meaning": "a true friend helps you when you need it",
+   "example": "A friend in need is a friend indeed.",
+   "source": "tatoeba",
+   "tatoebaId": 32841,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a drowning man will clutch at a straw",
+   "meaning": "desperate people will try anything for help",
+   "example": "A drowning man will clutch at a straw.",
+   "source": "tatoeba",
+   "tatoebaId": 3501289,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a day late and a dollar short",
+   "meaning": "Too late and too feeble to achieve the desired effect.",
+   "example": "His apology was a day late and a dollar short.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a contented mind is a perpetual feast",
+   "meaning": "a happy attitude makes life feel rich",
+   "example": "A contented mind is a perpetual feast.",
+   "source": "tatoeba",
+   "tatoebaId": 3053627,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a closed mouth catches no flies",
+   "meaning": "talking less keeps you out of trouble",
+   "example": "A closed mouth catches no flies.",
+   "source": "tatoeba",
+   "tatoebaId": 3103605,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a cigar is just a cigar",
+   "meaning": "some things are simple and mean nothing more",
+   "example": "Sometimes a cigar is just a cigar.",
+   "source": "tatoeba",
+   "tatoebaId": 923360,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a change is as good as a rest",
+   "meaning": "doing something different is as refreshing as resting",
+   "example": "A change is as good as a rest.",
+   "source": "tatoeba",
+   "tatoebaId": 10081638,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a cat in gloves catches no mice",
+   "meaning": "you must be bold to get what you want",
+   "example": "A cat in gloves catches no mice.",
+   "source": "tatoeba",
+   "tatoebaId": 9808665,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a burnt child dreads the fire",
+   "meaning": "someone who was hurt becomes careful",
+   "example": "A burnt child dreads the fire.",
+   "source": "tatoeba",
+   "tatoebaId": 326636,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "a bad workman always blames his tools",
+   "meaning": "people blame their tools for their own failures",
+   "example": "A bad workman always blames his tools.",
+   "source": "tatoeba",
+   "tatoebaId": 25368,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Yellow Boy",
+   "meaning": "A Winchester Model 1866 lever action rifle.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "X's and O's",
+   "meaning": "The fundamental elements of a play.",
+   "example": "The college co-ed signed her letter to her mother with X's and O's.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "X marks the spot",
+   "meaning": "used to say the treasure is exactly at this spot",
+   "example": "On the old pirate map, X marks the spot where the treasure lies.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Vietnam flashback",
+   "meaning": "a sudden vivid memory of a past trauma",
+   "example": "Tom had a Vietnam flashback.",
+   "source": "tatoeba",
+   "tatoebaId": 7884525,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Three Musketeers",
+   "meaning": "A group of three people who are very closely associated; a trio.",
+   "example": "We're the Three Musketeers of gardening!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Technicolor yawn",
+   "meaning": "An act of vomiting.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Tasmanian nativehen",
+   "meaning": "a flightless bird from Tasmania",
+   "example": "The Tasmanian nativehen is a bird that runs fast but cannot fly.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "TPS report",
+   "meaning": "a boring piece of office paperwork",
+   "example": "My boss is not satisfied with my TPS reports.",
+   "source": "tatoeba",
+   "tatoebaId": 858472,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Sisyphean labour",
+   "meaning": "a hard task that never seems to end",
+   "example": "Translating sentences at Tatoeba sometimes seems like Sisyphean labor.",
+   "source": "tatoeba",
+   "tatoebaId": 12833836,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Scout's honor",
+   "meaning": "Making a promise or oath.",
+   "example": "I will do that for you, Scout's honor.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "SAT word",
+   "meaning": "A particularly difficult or obscure word.",
+   "example": "He was just dropping SAT words left and right! Like who even says \"whence\" anymore?!",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Rorschach test",
+   "meaning": "a psychological test using inkblots",
+   "example": "The psychologist showed him inkblots as part of a Rorschach test.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Richard of York gave battle in vain",
+   "meaning": "a phrase to remember the rainbow colors in order",
+   "example": "Richard Of York Gave Battle In Vain.",
+   "source": "tatoeba",
+   "tatoebaId": 1797925,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Renaissance man",
+   "meaning": "a man with wide knowledge and many skills",
+   "example": "His father is a bit of a Renaissance man.",
+   "source": "tatoeba",
+   "tatoebaId": 8398541,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Real Programmer",
+   "meaning": "a skilled programmer who uses only basic tools",
+   "example": "He writes code with no tools, like a Real Programmer from the old days.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Ramadan mubarak",
+   "meaning": "a greeting wishing someone a blessed Ramadan",
+   "example": "She hugged her neighbors and said, Ramadan mubarak!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Prince Albert",
+   "meaning": "A community in Nova Scotia, Canada.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Polish parliament",
+   "meaning": "the parliament of Poland",
+   "example": "The Polish parliament passed a media reform bill.",
+   "source": "tatoeba",
+   "tatoebaId": 13799610,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "OK please",
+   "meaning": "OK; used to indicate acknowledgement or acceptance.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "New Agey",
+   "meaning": "related to New Age beliefs and spirituality",
+   "example": "Tom is kind of New Agey.",
+   "source": "tatoeba",
+   "tatoebaId": 14122321,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Mr. Big",
+   "meaning": "the secret boss of a criminal gang",
+   "example": "The detective finally caught Mr. Big, the boss of the gang.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Monday-morning quarterback",
+   "meaning": "a person who criticizes after the event is over",
+   "example": "Everybody can be a Monday morning quarterback, but we need some real expertise.",
+   "source": "tatoeba",
+   "tatoebaId": 6932196,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Ming vase",
+   "meaning": "an extremely valuable and fragile vase",
+   "example": "Tom broke Mary's expensive Chinese Ming vase.",
+   "source": "tatoeba",
+   "tatoebaId": 3475586,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Master of the Universe",
+   "meaning": "a very powerful and successful person",
+   "example": "Tom called himself the Master of the Universe.",
+   "source": "tatoeba",
+   "tatoebaId": 1026929,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Mary Celeste",
+   "meaning": "a ship found empty and drifting at sea",
+   "example": "The abandoned ship looked like a Mary Celeste, empty but still afloat.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Magna Carta",
+   "meaning": "an English charter from 1215 limiting the king's power",
+   "example": "The Magna Carta limited the power of the English king in 1215.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Mae West",
+   "meaning": "an old inflatable life jacket",
+   "example": "The pilot inflated his Mae West after landing in the sea.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Lot's wife",
+   "meaning": "a woman from the Bible who turned into salt",
+   "example": "Don't look back like Lot's wife, who turned into a pillar of salt.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Lord love a duck",
+   "meaning": "an exclamation of surprise",
+   "example": "Lord love a duck, look at the mess in here!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Lone Ranger",
+   "meaning": "a person who acts alone",
+   "example": "He works alone like a Lone Ranger and rarely asks for help.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Kilroy was here",
+   "meaning": "graffiti showing that someone was once at a place",
+   "example": "Someone wrote Kilroy was here on the old wall.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Kermit the Frog",
+   "meaning": "Bog.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Johnny Appleseed",
+   "meaning": "a kind, generous person who helps others and plants things",
+   "example": "He is a real Johnny Appleseed, always planting trees and helping neighbours.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jesus, Mary, and Joseph",
+   "meaning": "Alternative spelling of Jesus, Mary and Joseph using a serial comma.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jesus wept",
+   "meaning": "Expressing annoyed or shocked incredulity.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jesus God",
+   "meaning": "Synonym of Jesus Christ.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jedi mind trick",
+   "meaning": "a trick to make someone do what you want",
+   "example": "Mary used a Jedi mind trick on Tom.",
+   "source": "tatoeba",
+   "tatoebaId": 8836461,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Japanese full stop",
+   "meaning": "the small circle used to end sentences in Japanese",
+   "example": "I find the Japanese full stop cooler than the lame Western one. Don't you?",
+   "source": "tatoeba",
+   "tatoebaId": 10704594,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jack of all trades, master of none",
+   "meaning": "someone who does many things but is expert at none",
+   "example": "Jack of all trades, master of none.",
+   "source": "tatoeba",
+   "tatoebaId": 3387146,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jack and Jill",
+   "meaning": "the children in a famous nursery rhyme",
+   "example": "Jack and Jill went up the hill to fetch a pail of water.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Jabba the Hutt",
+   "meaning": "a giant alien crime boss from Star Wars",
+   "example": "The huge slimy villain in the movie was Jabba the Hutt.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Internet famous",
+   "meaning": "famous because of the Internet",
+   "example": "Did you know Tom was Internet famous?",
+   "source": "tatoeba",
+   "tatoebaId": 10371288,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Indian style",
+   "meaning": "Cross-legged.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I've been raped",
+   "meaning": "Indicates that the speaker has been raped.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm mute",
+   "meaning": "I cannot speak",
+   "example": "I'm mute, so I use sign language to talk.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm homosexual",
+   "meaning": "I am attracted to people of the same sex",
+   "example": "I'm homosexual, and my friends have always accepted me.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm going to hell for this",
+   "meaning": "used after a joke that might be offensive",
+   "example": "I'm going to hell for this.",
+   "source": "tatoeba",
+   "tatoebaId": 10179311,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm allergic to pollen",
+   "meaning": "I have an allergy to pollen",
+   "example": "Sorry for sneezing, I'm allergic to pollen.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm allergic to penicillin",
+   "meaning": "I have an allergy to penicillin",
+   "example": "Please tell the doctor I'm allergic to penicillin.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm allergic to nuts",
+   "meaning": "I have an allergy to nuts",
+   "example": "Please check the label, because I'm allergic to nuts.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm allergic to aspirin",
+   "meaning": "I have an allergy to aspirin",
+   "example": "I'm allergic to aspirin, penicillin, and sulfamides.",
+   "source": "tatoeba",
+   "tatoebaId": 1037082,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm agnostic",
+   "meaning": "I believe we cannot know if God exists",
+   "example": "I'm agnostic, so I don't know whether God exists.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm agender",
+   "meaning": "I do not identify as any gender",
+   "example": "I'm agender, so please use they when you talk about me.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm a lesbian",
+   "meaning": "I am a woman attracted to women",
+   "example": "I'm a lesbian, and my family has always supported me.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm a Catholic",
+   "meaning": "I belong to the Catholic Church",
+   "example": "I'm a Catholic, so I go to church on Sundays.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'm a Buddhist",
+   "meaning": "I follow the Buddhist religion",
+   "example": "I'm a Buddhist, so I try to live peacefully.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll see myself out",
+   "meaning": "I will leave on my own",
+   "example": "Don't get up, I'll see myself out.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll go to the foot of our stairs",
+   "meaning": "an exclamation of surprise",
+   "example": "Well, I'll go to the foot of our stairs.",
+   "source": "tatoeba",
+   "tatoebaId": 9435190,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll get my coat",
+   "meaning": "used to admit you embarrassed yourself and will leave",
+   "example": "Well, that joke fell flat, so I'll get my coat.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll drink to that",
+   "meaning": "I agree with that",
+   "example": "Better pay and shorter hours? I'll drink to that!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll be here all night",
+   "meaning": "said jokingly after a joke",
+   "example": "I'll be here all night.",
+   "source": "tatoeba",
+   "tatoebaId": 4132850,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll be bound",
+   "meaning": "I am sure of it",
+   "example": "He'll forget his keys again, I'll be bound.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'll be a monkey's uncle",
+   "meaning": "an exclamation of great surprise",
+   "example": "Well, I'll be a monkey's uncle!",
+   "source": "tatoeba",
+   "tatoebaId": 1670543,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I'd like to kiss you",
+   "meaning": "used to ask permission to kiss someone",
+   "example": "I'd like to kiss you.",
+   "source": "tatoeba",
+   "tatoebaId": 1043833,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I want to go to the toilet",
+   "meaning": "I need to use the bathroom",
+   "example": "I want to go to the toilet.",
+   "source": "tatoeba",
+   "tatoebaId": 12831888,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I tell a lie",
+   "meaning": "I am mistaken; I thought that what I said (or wrote) was true, but I have just realised that it is not.",
+   "example": "I visited Canada in 1996—no, I tell a lie, in 1997.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I resemble that remark",
+   "meaning": "used to joke that a criticism is true of you",
+   "example": "You call me lazy? I resemble that remark!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I lost my bag",
+   "meaning": "I no longer have my bag",
+   "example": "Please help me, I lost my bag at the station.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I like turtles",
+   "meaning": "a random, silly reply that ignores the topic",
+   "example": "Someone asked about politics, and he just said, I like turtles.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I know that's right",
+   "meaning": "used to show strong agreement",
+   "example": "Friday is pizza night, and I know that's right!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I kid you not",
+   "meaning": "used to insist you are telling the truth",
+   "example": "It rained for forty days, I kid you not.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I hope she sees this",
+   "meaning": "a mocking reply to someone trying to impress a woman",
+   "example": "I hope she sees this.",
+   "source": "tatoeba",
+   "tatoebaId": 1832144,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I have cancer",
+   "meaning": "I have a serious illness called cancer",
+   "example": "He told his family, I have cancer, and they promised to help.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I have a temperature",
+   "meaning": "I have a fever",
+   "example": "I can't come to school today, I have a temperature.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I got mine",
+   "meaning": "used by someone successful who doesn't care about others",
+   "example": "He pulled the ladder up behind him, saying, I got mine.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I do declare",
+   "meaning": "used to show surprise, in an old-fashioned way",
+   "example": "Well, I do declare, that is the biggest pie I've seen!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I did Nazi that coming",
+   "meaning": "Used to express surprise at an unforeseen event involving Nazis, Nazi imagery, or an accusation of Nazism.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I couldn't have said it better myself",
+   "meaning": "used to agree strongly with someone's words",
+   "example": "I couldn't have said it better myself.",
+   "source": "tatoeba",
+   "tatoebaId": 2308239,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I can't hear you over the sound of",
+   "meaning": "used to ignore what someone is saying",
+   "example": "What's that? I can't hear you over the sound of my lawnmower!",
+   "source": "tatoeba",
+   "tatoebaId": 10819777,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I approve this message",
+   "meaning": "said to show you support what you just said",
+   "example": "I'm Tom Jackson and I approve this message.",
+   "source": "tatoeba",
+   "tatoebaId": 13073859,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I am rubber, you are glue",
+   "meaning": "a childish reply meaning insults bounce back at the sender",
+   "example": "I am rubber, you are glue; whatever you say bounces off me and sticks to you.",
+   "source": "tatoeba",
+   "tatoebaId": 5298789,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I am a doctor",
+   "meaning": "I work as a physician",
+   "example": "Please let me through, I am a doctor!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "I am HIV positive",
+   "meaning": "I carry the HIV virus",
+   "example": "I am HIV positive, and with medicine I live a healthy life.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Houston, we have a problem",
+   "meaning": "used to report that a serious problem has happened",
+   "example": "Houston, we have a problem.",
+   "source": "tatoeba",
+   "tatoebaId": 3302536,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Holy of Holies",
+   "meaning": "the most sacred inner room of the ancient Jewish temple",
+   "example": "Only the high priest could enter the Holy of Holies in the temple.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Holy Mary",
+   "meaning": "Mary, the mother of Jesus",
+   "example": "The church has a statue of Holy Mary near the altar.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Hobson's choice",
+   "meaning": "a choice with only one real option",
+   "example": "With one shop open, it was Hobson's choice: buy there or go hungry.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Heil Hitler",
+   "meaning": "Used as a reference to Hitler and Nazism; depending on context it can imply support for Nazi ideas or it can imply that the person one is talking to resembles a Nazi.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Han Solo",
+   "meaning": "a daring, risk-taking person",
+   "example": "Pulling off that daring escape made him a real Han Solo.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Hamburger Helper",
+   "meaning": "Anything that extends, enhances, or bulks up a limited resource.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Greek calends",
+   "meaning": "a time that will never come",
+   "example": "He postponed it to the Greek calends.",
+   "source": "tatoeba",
+   "tatoebaId": 11496508,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Gordon Bennett",
+   "meaning": "an exclamation of surprise or annoyance",
+   "example": "Gordon Bennett, look at the price of petrol now!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God's eye",
+   "meaning": "a woven yarn decoration on sticks",
+   "example": "The child proudly wove a colorful God's eye from yarn and sticks.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God preserve us",
+   "meaning": "an exclamation of shock",
+   "example": "God preserve us, the whole roof has fallen in!",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God is in the detail",
+   "meaning": "details are very important",
+   "example": "God is in the detail.",
+   "source": "tatoeba",
+   "tatoebaId": 1319173,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God in heaven",
+   "meaning": "an exclamation of alarm or surprise",
+   "example": "God in heaven, don't leave me!",
+   "source": "tatoeba",
+   "tatoebaId": 9720340,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God helps those who help themselves",
+   "meaning": "you succeed when you make an effort yourself",
+   "example": "God helps those who help themselves.",
+   "source": "tatoeba",
+   "tatoebaId": 269654,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God does not play dice with the universe",
+   "meaning": "nature does not work by random chance",
+   "example": "God does not play dice with the universe.",
+   "source": "tatoeba",
+   "tatoebaId": 6292867,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "God does not play dice",
+   "meaning": "nature does not work by random chance",
+   "example": "God does not play dice with the universe.",
+   "source": "tatoeba",
+   "tatoebaId": 6292867,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Giorgio Armani",
+   "meaning": "A sandwich (layered snack).",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "G.I. Joe",
+   "meaning": "An American soldier.",
+   "example": "Most of the Dutch locals were glad to see G.I. Joe coming to town in 1944.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "French letter",
+   "meaning": "A condom.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Fort Knox",
+   "meaning": "A place which is very difficult to access or enter.",
+   "example": "After the security upgrades, the facility was essentially Fort Knox.",
+   "source": "wiktionary",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Florence Nightingale",
+   "meaning": "an outstanding and caring nurse",
+   "example": "Florence Nightingale is famous as the woman who began professional nursing.",
+   "source": "tatoeba",
+   "tatoebaId": 34061,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Evel Knievel",
+   "meaning": "a daredevil who takes wild risks",
+   "example": "He jumped the ditch on his bike like an Evel Knievel.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Elvis has left the building",
+   "meaning": "the show is over and the person has left",
+   "example": "Elvis has left the building.",
+   "source": "tatoeba",
+   "tatoebaId": 679472,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "E ticket",
+   "meaning": "a ticket stored electronically instead of on paper",
+   "example": "Please show your passport and E-ticket to the counter, hand over your luggage and check in.",
+   "source": "tatoeba",
+   "tatoebaId": 9992896,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Dry January",
+   "meaning": "a month without alcohol in January",
+   "example": "I'm doing Dry January this year and drinking only juice.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Dirty Harry",
+   "meaning": "a tough officer who ignores the rules",
+   "example": "The captain was a Dirty Harry who ignored all the rules.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Clapham Junction",
+   "meaning": "a famous busy railway station in London",
+   "example": "Many trains change at Clapham Junction, one of London's busiest stations.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Christmas comes but once a year",
+   "meaning": "used to excuse extra fun or spending at Christmas",
+   "example": "Christmas comes but once a year.",
+   "source": "tatoeba",
+   "tatoebaId": 2143534,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Christ on a cracker",
+   "meaning": "A humorous variation of the exclamation \"Christ\" or \"Jesus Christ\". Usually an expression of surprise, shock, exasperation etc.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Christ on a bike",
+   "meaning": "A humorous variation of the exclamation \"Christ alive\" or \"Christ\" or \"Jesus Christ\". Usually an expression of surprise, shock, exasperation etc.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Chinese jump rope",
+   "meaning": "a children's game played with a long loop of elastic",
+   "example": "The girls played Chinese jump rope with a long loop of elastic.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Cherry Picker",
+   "meaning": "a vehicle with a raised platform for reaching high places",
+   "example": "We climbed on the cherry picker to get a better view.",
+   "source": "tatoeba",
+   "tatoebaId": 6968413,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "California roll",
+   "meaning": "a type of sushi roll with crab and avocado",
+   "example": "Avocado is a key ingredient in California rolls.",
+   "source": "tatoeba",
+   "tatoebaId": 12106622,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Buddha belly",
+   "meaning": "a round, protruding belly",
+   "example": "You're starting to get a little Buddha belly.",
+   "source": "tatoeba",
+   "tatoebaId": 12803130,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Bronx cheer",
+   "meaning": "a rude noise made by blowing with the tongue out",
+   "example": "The crowd gave the referee a loud Bronx cheer.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Bart Simpson",
+   "meaning": "a naughty child who plays pranks",
+   "example": "Sami looked like Bart Simpson.",
+   "source": "tatoeba",
+   "tatoebaId": 5997306,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Andrew Jackson",
+   "meaning": "A United States twenty-dollar bill.",
+   "example": "",
+   "source": "none",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "American as apple pie",
+   "meaning": "having qualities seen as very American",
+   "example": "It's as American as apple pie.",
+   "source": "tatoeba",
+   "tatoebaId": 4552682,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "Adam's ale",
+   "meaning": "a joking name for plain drinking water",
+   "example": "Tom is a teetotaler and only drinks Adam's ale.",
+   "source": "tatoeba",
+   "tatoebaId": 8285138,
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  },
+  {
+   "idiom": "AI psychosis",
+   "meaning": "a mental illness worsened by using AI chatbots",
+   "example": "Doctors are studying AI psychosis, where chatbot use worsens a person's delusions.",
+   "source": "written",
+   "meaningSource": "chosen",
+   "tatoebaSentences": 1
+  }
+ ]
+}
