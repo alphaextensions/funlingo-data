@@ -14,7 +14,7 @@ To rebuild after editing `source/`:
 
     node scripts/build-idiom-shards.mjs path/to/funlingo/static/wordmeta/en-phrases.json
 
-jsDelivr keeps a copy of each file for up to 12 hours, so a change takes that long to reach every user.
+jsDelivr keeps a copy of each file for up to 12 hours and tells browsers to keep theirs for 7 days, so a change can take a week to reach a user who has already read that file.
 
 ## Sources and licence
 
