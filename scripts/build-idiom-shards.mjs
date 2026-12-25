@@ -17,14 +17,38 @@ const idiomShard = (key) => {
   return (hash % SHARDS).toString(16).padStart(2, '0');
 };
 
+// plain/plain-wordings.json: for an idiom's example, the same sentence said in
+// plain words ("It'll be very easy."), which Funlingo translates for the reader
+// in place of the idiom's own words; and the idioms whose example in source/
+// is not an example at all (a dictionary note), which get none.
+const wordings = JSON.parse(fs.readFileSync(path.join(root, 'plain', 'plain-wordings.json'), 'utf8'));
+const notExamples = new Set(wordings.rejected);
+
+// The meaning the card shows beside the idiom's name: the first senses of a
+// long dictionary definition, up to about 140 characters.
+const shortMeaning = (meaning) => {
+  const parts = String(meaning || '').replace(/\s+/g, ' ').trim().split(/;\s+/);
+  let kept = parts[0] || '';
+  for (const part of parts.slice(1)) {
+    if (`${kept}; ${part}`.length > 140) break;
+    kept = `${kept}; ${part}`;
+  }
+  return kept;
+};
+
 const examples = new Map();
 for (const file of fs.readdirSync(path.join(root, 'source')).filter((name) => name.endsWith('.json')).sort()) {
   for (const entry of JSON.parse(fs.readFileSync(path.join(root, 'source', file), 'utf8')).entries) {
     const key = idiomKey(entry.idiom);
-    if (entry.example && key.includes(' ') && !examples.has(key)) examples.set(key, entry.example.trim());
+    if (!entry.example || !key.includes(' ') || examples.has(key) || notExamples.has(key)) continue;
+    const plain = (wordings.plain[key] || '').trim();
+    const meaning = shortMeaning(entry.meaning);
+    examples.set(key, plain || meaning ? [entry.example.trim(), plain, meaning] : entry.example.trim());
   }
 }
 const idioms = examples.size;
+const withPlain = [...examples.values()].filter((value) => Array.isArray(value) && value[1]).length;
+const withMeaning = [...examples.values()].filter((value) => Array.isArray(value) && value[2]).length;
 
 const packPath = process.argv[2];
 if (packPath) {
@@ -70,4 +94,4 @@ for (let i = 0; i < SHARDS; i += 1) {
   bytes += text.length;
   largest = Math.max(largest, text.length);
 }
-console.log(`idioms ${idioms}, keys with inflected forms ${examples.size}, files ${SHARDS}, total ${bytes} bytes, largest file ${largest} bytes`);
+console.log(`idioms ${idioms}, with plain wording ${withPlain}, with meaning ${withMeaning}, keys with inflected forms ${examples.size}, files ${SHARDS}, total ${bytes} bytes, largest file ${largest} bytes`);
