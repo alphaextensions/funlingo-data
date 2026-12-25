@@ -20,6 +20,6 @@ jsDelivr keeps a copy of each file for up to 12 hours and tells browsers to keep
 
 - Entries marked `wiktionary`, and the meanings, are from [English Wiktionary](https://en.wiktionary.org) by way of [kaikki.org](https://kaikki.org), under CC BY-SA 4.0.
 - Entries marked `tatoeba` are sentences from [Tatoeba](https://tatoeba.org), under CC BY 2.0 FR. `tatoebaId` is the sentence's id: `https://tatoeba.org/sentences/show/<tatoebaId>`.
-- Entries marked `written` were written for this collection.
+- Entries marked `written` were written for this collection. In `04-rest-14808.json` they were written from the Wiktionary meaning of idioms that appear in no sentence collection.
 
 The collection as a whole is offered under CC BY-SA 4.0.
