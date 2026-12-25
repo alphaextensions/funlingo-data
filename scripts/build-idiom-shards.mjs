@@ -28,7 +28,23 @@ const idioms = examples.size;
 
 const packPath = process.argv[2];
 if (packPath) {
-  for (const [term, value] of Object.entries(JSON.parse(fs.readFileSync(packPath, 'utf8')).entries)) {
+  const pack = JSON.parse(fs.readFileSync(packPath, 'utf8')).entries;
+  // An idiom the phrase pack does not list has no inflected forms there
+  // ("cost an arm and a leg"): its first word is given the regular endings.
+  // A form that is not a word ("bited") is never asked for.
+  const listed = new Set(Object.keys(pack).map(idiomKey));
+  for (const [key, example] of [...examples]) {
+    if (listed.has(key)) continue;
+    const [first, ...rest] = key.split(' ');
+    if (!/^[a-z]{3,}$/.test(first)) continue;
+    const stem = first.endsWith('e') ? first.slice(0, -1) : first;
+    const forms = [/(s|x|z|ch|sh)$/.test(first) ? `${first}es` : `${first}s`, `${stem}ing`, `${stem}ed`];
+    for (const form of forms) {
+      const alias = [form, ...rest].join(' ');
+      if (!examples.has(alias)) examples.set(alias, example);
+    }
+  }
+  for (const [term, value] of Object.entries(pack)) {
     const key = idiomKey(term);
     const example = examples.get(idiomKey(value[1]));
     if (example && key.includes(' ') && !examples.has(key)) examples.set(key, example);
