@@ -18,7 +18,7 @@ jsDelivr keeps a copy of each file for up to 12 hours and tells browsers to keep
 
 ## Noun genders
 
-`gender/v1/<code>.json` hold the grammatical gender of common nouns for 19 languages (ar, ca, cs, da, de, el, es, fr, he, hi, it, nl, no, pl, pt, ro, ru, sv, uk), as `{ "n": { "lemma": "genders|plural" }, "f": { "form": "lemma|lemma" }, "g": { "lemma": { "gender": "meaning" } } }`. The extension downloads the learner's language once and keeps it. Each file's size and SHA-256 are pinned in the extension (`src/background/genderPackFiles.js`), so the files of a version folder must never change: a corrected list goes in a new folder (`v2`) with a new extension release. They are written from the extension's `static/wordmeta/gender/` by:
+`gender/v2/<code>.json` (and `gender/v1/`, which extensions released before 2026-12-31 still read) hold the grammatical gender of common nouns for 19 languages (ar, ca, cs, da, de, el, es, fr, he, hi, it, nl, no, pl, pt, ro, ru, sv, uk), as `{ "n": { "lemma": "genders|plural" }, "f": { "form": "lemma|lemma" }, "g": { "lemma": { "gender": "meaning" } } }`. The extension downloads the learner's language once and keeps it. Each file's size and SHA-256 are pinned in the extension (`src/background/genderPackFiles.js`), so the files of a version folder must never change: a corrected list goes in a new folder (`v3`) with a new extension release. They are written from the extension's `static/wordmeta/gender/` by:
 
     node scripts/export-gender-data.mjs path/to/funlingo-data
 
